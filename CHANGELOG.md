@@ -2,6 +2,105 @@
 
 Catatan perubahan tiap versi aplikasi desktop Pilar ERP. Installer: [Releases](https://github.com/NaviaAng/pilar-erp-installer/releases/latest) atau https://app.pilarsukses.com/unduh/.
 
+## 1.0.122 (29 November 2026)
+
+### Baru
+- **Pengaturan Perusahaan › Fitur › Kiriman Kontainer** (bawaan mati): untuk usaha kiriman kontainer antar pulau. Saat dinyalakan, aplikasi
+  melengkapi akun yang kurang, jenis PPN **PPN Besaran Tertentu 1,1%**, lima jenis kontainer, dan 13 komponen biaya beserta item Jasa `ANG-…`
+  (jenis kontainer dan komponen bawaan hanya saat pertama kali).
+- **Angkutan › Kiriman Kontainer**: satu kontainer untuk satu konsumen dari order sampai surat jalan kembali, bernomor **KRM** dengan job bernomor
+  sama. Tahap dihitung sendiri; nomor kontainer diperiksa (peringatan); tahan antar untuk konsumen bayar sebelum antar; jenis PPN mengikuti komponen
+  ongkos angkut; rincian tagihan, biaya perkiraan (tersalin dari kiriman serupa), titik bongkar, laba perkiraan, batal, pulihkan, serta tutup dan
+  buka job.
+- **Angkutan › Packing List Kapal** (nomor **PLK**): kiriman satu kapal diketik langsung di tabel (satu baris satu kiriman, bisa beberapa kontainer
+  sekaligus), pasang kiriman belum dijadwalkan, pindah kapal, **Tutup Daftar**, **Berangkat**, dan **Tiba** dari cabang tujuan.
+- Halaman menu **Angkutan** juga berisi master **Lokasi** (gudang, pelabuhan, depo, pool), **Kapal**, **Jenis Kontainer**, dan **Komponen Biaya**.
+  Setiap menu Angkutan punya topik Tutorial.
+- **Konsumen**: **Termin (hari)** mengisi jatuh tempo faktur penjualan konsumen itu, dan tanda **Bayar Sebelum Antar** (bila fitur menyala) menahan
+  antar kiriman barunya.
+- **Supplier**: **Jenis pengangkut** (Pelayaran atau Vendor armada) bila fitur menyala; hanya supplier Pelayaran yang bisa dipilih untuk kapal.
+- **Pengaturan Perusahaan › Fitur › Aturan Kiriman Kontainer**: jenis PPN ber-ongkos angkut dan tanpa ongkos angkut untuk kiriman, serta **Faktur
+  tanpa surat jalan kembali** untuk faktur dari kiriman.
+- **Cabang**: tipe cabang baru **Pool / Garasi**.
+- Akun **5-2130 Biaya Angkutan Laut (Freight)** dan **5-2140 Biaya Pelabuhan** masuk template bagan akun usaha Pengangkutan / Ekspedisi; perusahaan
+  Pengangkutan baru juga langsung mendapat jenis PPN 1,1%.
+- Kiriman dan Packing List ikut **Penomoran Dokumen** (KRM, PLK), **Riwayat**, **Data Terhapus**, **Bersihkan Data** per jenis, hapus permanen,
+  paket **Ekspor & Backup**, **Koreksi Satuan Dasar**, dan **Advanced AI**.
+- **Job kiriman di dokumen keuangan** (fitur Kiriman Kontainer menyala, hak Lihat Kiriman): kolom **Job** di baris **Kas Masuk**, **Kas Keluar**,
+  **Tagihan Biaya**, **Jurnal Umum**, **Faktur Penjualan**, dan **Potongan & biaya** pelunasan, untuk menandai uang satu kiriman (juga dari cabang
+  lain). Ketik sebagian nomor job, nama konsumen, atau nomor kontainer di selnya untuk mencari. Pendapatan dan diskon faktur dipisah per job; retur
+  penjualan mengikuti job baris faktur asalnya.
+- **Buku Besar**: kolom **Job** (klik untuk membuka kirimannya) dan cari nomor job.
+- **Kiriman Kontainer**: **DP diterima** dan **Sisa DP** di panel tagihan, serta daftar **Dokumen ber-job**. Kiriman yang job-nya masih dipakai
+  dokumen berlaku tidak bisa dihapus.
+- **Faktur dari kiriman**: **Faktur Penjualan › Import dari › Kiriman** (satu atau beberapa kiriman satu konsumen dan satu jenis PPN) serta tombol
+  **Buat Faktur** di form Kiriman dan di Packing List. Jenis PPN, termin, catatan baris, dan **Job** terisi dari kirimannya, pembayarannya bawaan
+  **Kredit (Piutang)** (akun atau jumlah dibayar yang sudah dipilih sendiri tidak diganti), dan sumbernya tampil sebagai kanal **Angkutan** di
+  laporan (bukan struk: di **Jam Ramai** masuk *Tanpa jam*). **Faktur tanpa
+  surat jalan kembali** (bebas, peringatan, atau tolak) kini berlaku.
+- **Biaya kiriman**: tombol **Catat Biaya** di form Kiriman (Kas Keluar atau Tagihan Biaya) dan **Tagihan Biaya › Import dari › Biaya kiriman**
+  (tagihan pelayaran dan vendor sekaligus, disaring per Packing List dan komponen).
+- **Kiriman Kontainer**: **Status Tagih** sampai **Lunas**, nomor faktur dan dokumen biaya di tiap baris, panel **Difaktur** dan laba **Tercatat**
+  dari jurnal, tombol **Ambil dari biaya** untuk baris penggantian biaya beserta peringatan selisihnya.
+- **Laporan Angkutan** (Menu Laporan): **Laba per Kiriman** (rinci, per kapal, konsumen, rute, bulan, komponen, dan Dibanding Buku Besar),
+  **Kontainer Belum Diantar**, **Kiriman Belum Ditagih**, **Surat Jalan Belum Kembali**, **Biaya Kiriman Belum Ditagih Supplier**, dan **Pendapatan /
+  Biaya Angkutan Tanpa Job**; klik dua kali baris membuka kiriman atau dokumen asalnya.
+- **Beranda**: kartu **Kontainer belum diantar** beserta tahan antar, surat jalan lebih dari 7 hari, dan kiriman belum ditagih.
+- **Cetak Angkutan**: **Packing List Kapal** (A4 mendatar, dengan atau tanpa harga) dan **Surat Jalan Kiriman** (A4, tanpa harga, jumlah rangkap diatur
+  di **Pengaturan Cetak**).
+- **Faktur penjualan dari kiriman**: cetakan memuat catatan tiap baris dari kiriman (nomor kontainer, kapal, rute, surat jalan), memisahkan **Subtotal
+  Jasa** dan **Penggantian Biaya**, serta memuat **No. bukti** tiap baris penggantian; baris **Dasar PPh 23** bisa dinyalakan di **Pengaturan Cetak**.
+- **Import Data › Angkutan**: **Lokasi**, **Kapal**, dan **Kiriman Kontainer** (untuk kiriman yang sedang berjalan saat mulai pakai), serta
+  **Packing List Kapal › Import dari › Excel / Teks** untuk mengisi grid dari daftar Excel atau teks tempel.
+
+### Perbaikan
+- Kolom **Kendaraan** di baris **Kas Masuk / Keluar**, **Tagihan Biaya**, **Jurnal Umum**, **Faktur Pembelian**, dan **Biaya Rutin**: menghapus teks
+  selnya kini mengosongkan kendaraan. Sebelumnya kendaraan lama dipakai lagi saat pindah sel atau Simpan.
+- **Login**: versi baru kini diperiksa begitu layar login dibuka, sehingga aplikasi diperbarui sebelum password diisi dan cukup login satu kali.
+- **Login**: bila pembaruan terjadi sesudah menekan **Masuk**, **Kode Perusahaan** dan **Username** yang tadi diketik tetap terisi saat aplikasi terbuka
+  lagi (sebelumnya kembali ke perusahaan login sebelumnya).
+
+### Perlu diperhatikan
+- Hak **Laporan Angkutan** dan **Cetak Angkutan** hanya dipegang **Admin** (juga di perusahaan baru; jabatan Akunting tidak mendapatkannya) sampai
+  dicentang di **Jabatan & Hak Akses**. Angka harga dan biaya di laporan mengikuti hak **Lihat Harga Jual Kiriman** dan **Lihat Biaya Perkiraan & Laba
+  Kiriman**.
+- Baris **Dasar PPh 23** di cetakan faktur bawaannya **mati**: nyalakan sesudah disetujui konsultan pajak perusahaan.
+- Import **Kiriman Kontainer** memakai **No Referensi** (wajib, unik per konsumen per cabang) supaya tidak terimport dua kali; kiriman yang sudah
+  ditagih sebelum mulai pakai diimport dengan **Harga** kosong.
+- Satu rincian tagihan hanya bisa masuk **satu** faktur berlaku dan satu biaya kiriman hanya **satu** Kas Keluar atau Tagihan Biaya berlaku. Baris
+  rincian, biaya, dan konsumen kiriman yang sudah difaktur atau dicatat terkunci sampai dokumennya dibatalkan atau dihapus (jenis PPN kiriman
+  terkunci selama ada rincian difaktur).
+- Faktur dari kiriman tidak bisa disalin (juga sebagai sumber Pesanan Penjualan). Qty atau harga yang diubah dari rincian butuh hak **Ubah Harga &
+  Potongan** atau persetujuan atasan; qty yang dikurangi tidak bisa ditagih lagi.
+- Memulihkan faktur atau dokumen biaya dari kiriman ditolak bila rincian atau biayanya sudah dipakai dokumen lain, dihapus, atau diubah.
+- Retur penjualan tidak membuka kembali rincian tagihan kiriman.
+- Faktur dan biaya dari kiriman tidak punya hak baru: **Import dari › Kiriman** butuh Buat Penjualan, Lihat Kiriman, dan Lihat Harga Jual Kiriman;
+  **Import dari › Biaya kiriman** butuh Buat Tagihan Biaya, Lihat Kiriman, dan Lihat Biaya & Laba; **Catat Biaya** butuh Lihat Kiriman dan Buat Kas
+  Keluar atau Tagihan Biaya.
+- Semua hak kelompok **Angkutan** hanya dipegang **Admin**. Centang sendiri di **Jabatan & Hak Akses** untuk jabatan lain.
+- Kiriman dan Packing List tidak menjurnal, jadi tidak terikat kunci periode, batas backdate, dan batas tanggal ke depan. **Batas lihat** jabatan
+  berlaku juga di cabang tujuan: jabatan berbatas ketat di sana tidak melihat order lama.
+- Analisa **Kontrol: Batal, Hapus, Ubah Harga** juga menghitung kiriman dan Packing List; mengisi tanggal tahap terhitung **Ubah**.
+- Setelan PPN 1,1% harus disetujui konsultan pajak perusahaan sebelum dipakai.
+- Item Jasa bawaan `ANG-…` boleh dijual, jadi ikut muncul di **Kasir**; nonaktifkan item yang tidak dipakai.
+- Konsumen, supplier, item, akun, jenis PPN, lokasi, kapal, jenis kontainer, dan komponen yang dipakai master atau dokumen Angkutan tidak bisa
+  dihapus (nonaktifkan atau ganti dulu). Jenis item yang dipakai komponen biaya atau rincian tagihan tidak bisa diganti dari Jasa, dan akun biaya
+  komponen maupun akun yang tercatat di biaya perkiraan kiriman tidak bisa dijadikan akun induk atau tipe selain HPP / Beban.
+- Perusahaan dengan bagan akun sendiri: akun berkode sama hanya dipakai komponen biaya bila nama dan tipenya cocok; bila tidak, akun berkode lain yang
+  bernama sama dan tipenya cocok, selain itu dikosongkan. Periksa **Akun Pendapatan** dan **Akun Biaya** di **Komponen Biaya** sesudah menyalakan
+  fitur.
+- **Bersihkan Data** hanya menyambung lagi komponen bawaan untuk bagian yang dibersihkan (item atau akun); jenis PPN tidak disentuh.
+- Kolom Job hanya berarti bagi perusahaan berfitur Kiriman Kontainer; tanpa job, jurnalnya sama seperti sebelumnya. Di faktur, kas, tagihan, dan pelunasan, HPP barang
+  stok, PPN, piutang, utang, dan kas tidak ikut membawa job.
+- Mengganti job sama dengan mengubah dokumen: periode ditutup, kunci transaksi, faktur diretur, faktur dibayar (bila pengaturannya tidak boleh),
+  rekening koran tercocok (kecuali Jurnal Umum), dan Kas Masuk / Keluar buatan Tutup Kas tetap berlaku. Isi Job saat faktur dibuat. Job yang ditutup atau
+  terhapus ditolak untuk baris baru.
+- Aplikasi versi lama dan web /outlet tidak menghapus job maupun tautan kiriman yang sudah ada, tetapi baris baru yang dibuat di sana tanpa job.
+- **Integrasi Quinos** menolak Update / Batalkan faktur yang baris atau potongan pelunasannya ber-job. **Bersihkan Data** melepas tanda Job dari
+  dokumen yang tidak ikut dihapus (dihalangi bila jurnalnya di periode ditutup).
+- Pembaruan server menyusun ulang tabel jurnal serta baris penjualan, kas, tagihan biaya, dan potongan pelunasan: pada data besar perlu waktu
+  lebih lama saat pertama menyala.
+
 ## 1.0.121 (28 November 2026)
 
 ### Baru

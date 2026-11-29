@@ -5,13 +5,13 @@ Repo ini hanya berisi **installer** dan **riwayat perubahan**. Kode sumber tidak
 
 ## Unduh
 
-**Versi terbaru: 1.0.121** (28 November 2026)
+**Versi terbaru: 1.0.122** (29 November 2026)
 
 - **[PilarErp-Setup.exe](https://github.com/NaviaAng/pilar-erp-installer/releases/latest/download/PilarErp-Setup.exe)** (2,2 MB)
 - Semua versi: [Releases](https://github.com/NaviaAng/pilar-erp-installer/releases)
 - Juga tersedia di https://app.pilarsukses.com/unduh/
 
-SHA-256 installer 1.0.121: `59b6526e83e9ff38b4701be9752449254a8f83dd1203b7dfb35eefd1828fe09f`
+SHA-256 installer 1.0.122: `b292ac41aaaa346554d46d98f29b183cdd60dcd92434cd7f384f2a8df1bd2e5b`
 
 ## Pasang
 
