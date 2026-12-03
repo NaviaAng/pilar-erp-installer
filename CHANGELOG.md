@@ -2,6 +2,24 @@
 
 Catatan perubahan tiap versi aplikasi desktop Pilar ERP. Installer: [Releases](https://github.com/NaviaAng/pilar-erp-installer/releases/latest) atau https://app.pilarsukses.com/unduh/.
 
+## 1.0.123 (4 Desember 2026)
+
+### Baru
+- **Closing Harian**: hitung stok dan Tutup Transaksi kini dua tab utama sendiri (empat tombol di atas form: Import Penjualan, Closing Kas,
+  **Laporan Stok**, **Tutup Transaksi**), masing-masing dengan hak aksesnya sendiri dan tanpa sub-tab di dalamnya.
+- **Jabatan & Hak Akses**: hak baru **Tutup Transaksi Closing** (Penjualan; Lihat = tab Tutup Transaksi, hasil hitung dan selisih, cetak; Buat = Tutup Transaksi).
+  Hak **Closing Harian** kini untuk tab Laporan Stok saja, jadi satu jabatan bisa mengurus hitung stok tanpa boleh menutup transaksi, atau sebaliknya.
+
+### Perbaikan
+- **Opname Harian / Laporan Stok**: tombol tersusun Lihat, Ubah, Generate dokumen, **Mulai Hitung** (dulu Open), Cetak. Di **Cetak ▾**, lembar hitung untuk
+  ditulisi tangan ada di kelompok **Lembar Kosong Hitung** (dulu Tanpa harga).
+- Struk **Hasil Opname Stock** berganti nama menjadi **Hasil Hitung Stok** dan hanya dicetak dari tab **Tutup Transaksi** (tidak lagi di Cetak dokumen opname).
+
+### Perlu diperhatikan
+- Hak **Closing Harian Buat** tidak lagi cukup untuk **Tutup Transaksi**. Saat pembaruan, jabatan yang sudah bisa melihat / menutup closing otomatis mendapat
+  **Tutup Transaksi Closing** Lihat / Buat, jadi tidak ada yang tiba-tiba tertolak. Jabatan yang dibuat sesudah pembaruan perlu dicentang sendiri.
+- Web **/outlet/**: tombol **Tutup Transaksi** mengikuti hak **Tutup Transaksi Closing** Buat; layar Selisih terbuka untuk hak Closing Harian atau Tutup Transaksi Closing.
+
 ## 1.0.122 (29 November 2026)
 
 ### Baru
