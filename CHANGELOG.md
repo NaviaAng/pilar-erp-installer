@@ -2,6 +2,16 @@
 
 Catatan perubahan tiap versi aplikasi desktop Pilar ERP. Installer: [Releases](https://github.com/NaviaAng/pilar-erp-installer/releases/latest) atau https://app.pilarsukses.com/unduh/.
 
+## 1.0.124 (9 Desember 2026)
+
+### Perbaikan
+- **Installer**: unduhan yang gagal dengan "Server Certificate Invalid or not present" (sering di Windows 7) kini menjelaskan penyebabnya di PC itu,
+  yaitu root sertifikat "ISRG Root X1" belum ada atau TLS 1.2 Windows 7 belum aktif (update KB3140245), dan menawarkan **Perbaiki sekarang**: alat
+  perbaikan disimpan ke Desktop (folder **Perbaikan HTTPS Pilar ERP**) lalu dijalankan sebagai Administrator.
+
+### Perlu diperhatikan
+- Windows 7 yang belum punya update KB3140245 tetap perlu memasangnya sendiri dari Microsoft Update Catalog; langkahnya ada di Tutorial **Pasang Aplikasi**.
+
 ## 1.0.123 (4 Desember 2026)
 
 ### Baru

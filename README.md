@@ -5,13 +5,13 @@ Repo ini hanya berisi **installer** dan **riwayat perubahan**. Kode sumber tidak
 
 ## Unduh
 
-**Versi terbaru: 1.0.123** (4 Desember 2026)
+**Versi terbaru: 1.0.124** (9 Desember 2026)
 
 - **[PilarErp-Setup.exe](https://github.com/NaviaAng/pilar-erp-installer/releases/latest/download/PilarErp-Setup.exe)** (2,2 MB)
 - Semua versi: [Releases](https://github.com/NaviaAng/pilar-erp-installer/releases)
 - Juga tersedia di https://app.pilarsukses.com/unduh/
 
-SHA-256 installer 1.0.123: `8446ba43ea46fa2b2c511c7e645c23271b036e1d75c318031bc91a72d42b4593`
+SHA-256 installer 1.0.124: `0de5d26e754b01c40f9539d239a96a59d1801fb9d212619d89b68b91aa72f8fe`
 
 ## Pasang
 
@@ -20,6 +20,9 @@ SHA-256 installer 1.0.123: `8446ba43ea46fa2b2c511c7e645c23271b036e1d75c318031bc9
    yang butuh .NET Framework 4.8 (bila belum ada, installer menunjukkan tautan unduhnya).
 3. Aplikasi diunduh dari server Pilar ERP (±90 MB, atau ±40 MB untuk Windows 7), lalu pintasan dibuat di Start Menu dan Desktop.
 4. Windows bisa menampilkan peringatan SmartScreen karena installer belum ditandatangani: pilih **More info** › **Run anyway**.
+5. Windows 7 yang jarang diperbarui bisa gagal dengan pesan *Server Certificate Invalid or not present*. Jawab **Yes** pada **Perbaiki sekarang?**:
+   installer memasang sertifikat root ISRG Root X1 dan mengaktifkan TLS 1.2. Bila diminta, pasang juga update Windows **KB3140245** dari Microsoft Update
+   Catalog, restart, lalu jalankan installer lagi.
 
 Installer hanya dibutuhkan untuk PC baru. PC yang sudah terpasang memperbarui diri sendiri saat Anda menekan **Masuk**.
 
