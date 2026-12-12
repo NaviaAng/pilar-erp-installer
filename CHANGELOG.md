@@ -2,6 +2,31 @@
 
 Catatan perubahan tiap versi aplikasi desktop Pilar ERP. Installer: [Releases](https://github.com/NaviaAng/pilar-erp-installer/releases/latest) atau https://app.pilarsukses.com/unduh/.
 
+## 1.0.126 (12 Desember 2026)
+
+### Baru
+- **Laporan › Paket Laporan**: banyak laporan dan analisa disusun menjadi satu PDF A4 mendatar (sampul, daftar isi, grafik, tabel, total) untuk
+  **Pemegang Saham**, **Direksi**, atau **Manajemen**, per hari, minggu, bulan, kuartal, semester, atau tahun. Bisa **Simpan PDF** atau **Cetak**.
+- **Laporan › Menu Laporan › Perubahan Ekuitas** (grup Laporan Keuangan): saldo awal, penambahan, pengurangan, laba (rugi) periode, pemindahan laba,
+  dan saldo akhir per akun Modal; total saldo akhir sama dengan Modal di Neraca. Ikut Paket Laporan tahunan (Pemegang Saham dan Direksi).
+- **Analisa › Titik Impas & Rasio Neraca › Rasio Neraca**: kolom **ROE %** dan **ROA %** (laba bersih 12 bulan).
+- **Akuntansi › Anggaran**: anggaran beban per akun, cabang, dan bulan; bisa diisi lewat **Import Data › Anggaran**.
+- Laporan **Anggaran vs Realisasi** (Laporan Keuangan): per akun, per bulan, atau per cabang; beban di atas anggaran ditandai merah.
+- Analisa **Biaya Tenaga Kerja**: biaya tenaga kerja, % terhadap penjualan, dan prime cost per bulan atau per cabang. Akun yang dihitung ditandai
+  **Biaya tenaga kerja** di **Akun (COA)**.
+- Analisa **ROI & Balik Modal per Cabang**: investasi (aset tetap + **Investasi Lain**), laba 12 bulan, ROI, dan perkiraan balik modal. **Cabang** mendapat
+  isian **Investasi Lain** dan **Tanggal Buka**.
+- **Paket Laporan** memuat ketiga laporan di atas.
+
+### Perlu diperhatikan
+- Hak **Paket Laporan** baru hanya dimiliki Admin; jabatan lain diberi lewat **Jabatan & Hak Akses**. **Simpan PDF** juga memerlukan hak
+  **Salin Semua Isi Tabel**, sama seperti **Export Excel**.
+- Hak **Perubahan Ekuitas** bawaan hanya untuk Admin; jabatan lain diberi lewat matriks Jabatan.
+- Hak **Anggaran**, laporan **Anggaran vs Realisasi**, **Biaya Tenaga Kerja**, dan **ROI & Balik Modal per Cabang** hanya dimiliki Admin; jabatan lain
+  diberi lewat **Jabatan & Hak Akses**.
+- Perusahaan yang sudah berjalan: tandai dulu akun gaji dan tunjangan sebagai **Biaya tenaga kerja** di **Akun (COA)**, kalau tidak analisanya kosong.
+- **Investasi Lain** hanya untuk biaya di luar aset tetap terdaftar. Biaya yang sudah masuk beban atau diamortisasi akan terhitung dua kali.
+
 ## 1.0.125 (12 Desember 2026)
 
 ### Baru
