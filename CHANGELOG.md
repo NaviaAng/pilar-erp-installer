@@ -2,6 +2,18 @@
 
 Catatan perubahan tiap versi aplikasi desktop Pilar ERP. Installer: [Releases](https://github.com/NaviaAng/pilar-erp-installer/releases/latest) atau https://app.pilarsukses.com/unduh/.
 
+## 1.0.127 (12 Desember 2026)
+
+### Baru
+- **Laporan › Menu Laporan › Pecah Stok: Aturan vs Realisasi** (grup Laporan Persediaan): hasil pecah stok yang dicatat dibandingkan hasil menurut aturan
+  pecah di master item. **Per Item** (rendemen nyata, selisih qty dan nilai), **Rincian Menyimpang** (baris yang selisihnya melebihi toleransi, dengan
+  tanggal, nomor, cabang, user), dan **Per User** (berapa baris tiap user yang menyimpang, lebih atau kurang dari aturan).
+
+### Perlu diperhatikan
+- **Pecah Stok** kini menyimpan isi aturan pecah di tiap baris saat dokumen disimpan, supaya laporan tetap benar walau aturan di master diubah kemudian.
+  Dokumen lama dibandingkan dengan aturan master yang berlaku sekarang.
+- Hak laporan baru ini hanya dimiliki Admin; jabatan lain diberi lewat **Jabatan & Hak Akses**.
+
 ## 1.0.126 (12 Desember 2026)
 
 ### Baru
