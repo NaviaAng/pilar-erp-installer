@@ -2,6 +2,215 @@
 
 Catatan perubahan tiap versi aplikasi desktop Pilar ERP. Installer: [Releases](https://github.com/NaviaAng/pilar-erp-installer/releases/latest) atau https://app.pilarsukses.com/unduh/.
 
+## 1.0.125 (12 Desember 2026)
+
+### Baru
+- **Web /outlet/ (HP) › Menu**: tombol **Menu** baru di bilah bawah memuat menu yang sama dengan ribbon desktop (halaman, kelompok, nama, urutan,
+  dan hak yang sama), bisa dibuka-tutup per halaman dan dicari. Menu yang belum ada layarnya di HP tampil abu-abu berlencana **Desktop**.
+  Dashboard HP mendapat aksi cepat **Semua menu**.
+- **Web /outlet/ (HP) › Retur Penjualan** dan **Retur Pembelian**: daftar 7 hari terakhir, retur baru dari faktur asal (cari faktur, isi qty yang
+  diretur), ubah, batal, dan hapus dari HP. Nilai retur memotong sisa piutang / utang faktur asal; sisanya dikembalikan lewat kas / bank yang dipilih.
+  Di menu HP, kedua menu ini tidak lagi abu-abu.
+- **Web /outlet/ (HP) › Penerimaan Piutang** dan **Pembayaran Utang**: daftar 7 hari terakhir, pelunasan baru (pilih konsumen / supplier dari daftar
+  yang masih punya sisa, isi jumlah per dokumen atau **Lunasi semua**, pilih kas / bank), ubah, dan hapus dari HP. Di menu HP, kedua menu ini tidak
+  lagi abu-abu.
+- **Web /outlet/ (HP, tablet, komputer) › Kas Masuk**, **Kas Keluar**, dan **Transfer Kas**: daftar 7 hari terakhir, dokumen baru (pilih akun lawan
+  dengan mengetik kode / nama, banyak baris, potongan minus; transfer dengan biaya), ubah, batal, dan hapus. Di menu web ketiganya tidak lagi abu-abu.
+- **Web /outlet/ (HP, tablet, komputer) › Item Masuk** dan **Item Keluar**: daftar 7 hari terakhir, dokumen baru (cari item berstok; Item Keluar juga
+  Menu ber-resep; akun lawan opsional; harga pokok Item Masuk bagi pemegang hak harga modal), ubah, dan hapus beralasan.
+- **Web /outlet/ › Kartu Stok**: mutasi satu item di cabang aktif per periode, ringkas atau lengkap, dengan saldo berjalan.
+- Di menu web ketiganya tidak lagi abu-abu.
+- **Web /outlet/ (HP, tablet, komputer) › Penjualan** setara Faktur Penjualan desktop untuk transaksi harian: cari konsumen dari master, Daftar Harga Jual
+  (otomatis per konsumen / cabang, harga bertingkat), promo diskon dan beli X gratis Y, potongan baris dan diskon faktur, serta total pajak (DPP, PPN,
+  biaya layanan, PB1, pembulatan) yang sama dengan hasil simpan.
+- **Web /outlet/ (HP, tablet, komputer) › Buku Besar** (Akuntansi › Jurnal): pilih akun (akun induk = semua sub-akunnya, kosong = semua akun),
+  cabang, dan periode; ringkasan per akun (saldo awal, debit, kredit, saldo akhir) yang bisa diketuk, lalu mutasi satu akun dengan saldo berjalan,
+  50 baris per halaman, dan cari di semua halaman. Hak sama dengan desktop (Buku Besar, Lihat); di menu web tombolnya tidak lagi abu-abu.
+- **Web /outlet/ (HP, tablet, komputer) › Item**: cari item menurut kode, nama, atau barcode (termasuk barcode satuan konversi), saring jenis dan
+  status aktif, lalu lihat rinciannya: data utama, stok per cabang yang boleh diakses, satuan & konversi, pecah stok, resep / komponen, dan daftar
+  harga jual yang memuat item itu. Harga pokok hanya tampil bagi pemegang hak Lihat Harga Modal di Pembelian & Item, sama dengan desktop.
+- Di menu web, **Persediaan › Item** tidak lagi abu-abu.
+- **Web /outlet/ (HP, tablet, komputer) › Pembelian** setara Faktur Pembelian desktop untuk pembelian harian: cari supplier dari master (atau tanpa
+  supplier), satuan beli, harga kesepakatan supplier (Daftar Harga Beli) dengan tanda beda harga, harga bawaan dari harga beli terakhir / HPP, potongan
+  baris dan diskon faktur, jenis PPN, pembulatan, jatuh tempo, catatan baris, dan pembayaran. Total yang tampil sama dengan hasil simpan, dan mengubah
+  faktur yang barangnya sudah terjual menampilkan penyesuaian HPP seperti desktop. Saat faktur diubah, baris lama menampilkan kesepakatan supplier yang
+  berlaku sekarang (beda dari harganya = ditandai) tanpa mengubah harganya, juga seperti desktop.
+- **Web /outlet/ › Penjualan**: satuan jual seperti desktop. Baris baru memakai **Satuan jual bawaan** item bila satuan itu masih untuk jual (selain itu
+  satuan dasar), item dengan dua satuan jual atau lebih punya pilihan satuan di barisnya, dan hasil cari item menampilkan harga jual item untuk
+  satuan itu (mis. "Rp 45.000 / dus"). Mengganti satuan mengisi harga daftar satuan baru; untuk item harga bebas harganya dikosongkan untuk diisi
+  lagi. Faktur yang diubah tetap memakai satuan dan isi tersimpan walau master item sudah diubah.
+- **Web /outlet/ › Penjualan**: bila pengingat beda harga menyala (Pengaturan Perusahaan › Penjualan ›
+  **Ingatkan bila harga jual beda dari harga daftar**), baris yang harganya beda dari harga daftar melebihi toleransi ditandai "beda harga" (oranye)
+  dan disebut di pertanyaan Simpan, seperti desktop.
+
+### Perbaikan
+- Penjualan dari web di perusahaan yang memakai Daftar Harga tidak lagi memakai Harga Dasar (yang membuat kasir tanpa hak Ubah Harga diminta
+  persetujuan atasan).
+- **Web /outlet/ (HP, tablet, komputer)**: sesudah **Keluar**, pengguna berikutnya di HP atau tab browser yang sama tidak lagi melihat isian milik pengguna
+  sebelumnya: form Penjualan, Pembelian, Retur, Pelunasan, Kas, Item Masuk / Keluar, dan Permintaan transfer yang belum disimpan, serta hasil **Kartu Stok**
+  beserta harga pokoknya. Ganti cabang juga menutup form yang belum disimpan dan mengosongkan Kartu Stok; bila hak Anda berubah, hasil Kartu Stok dikosongkan.
+- **Web /outlet/**: tombol **Ubah** di daftar dokumen bisa ditekan lagi setelah gagal memuat dokumennya (mis. sinyal putus).
+- **Web /outlet/ › Pembelian**: isian harga kini mengikuti hak **Lihat Harga di Pembelian & Retur Pembelian**, sama dengan desktop, jadi user yang
+  punya hak itu tetapi tidak punya hak **Lihat Harga Modal di Pembelian & Item** bisa mengisi harga. Sebelumnya isian harga tidak tampil baginya dan
+  fakturnya tersimpan berharga Rp 0. Tanpa kesepakatan supplier harga barisnya kosong untuk diketik sendiri; harga yang dibiarkan kosong tetap
+  tersimpan Rp 0, juga sama dengan desktop.
+- **Web /outlet/ › Pembelian**: pilihan supplier tidak lagi memuat supplier nonaktif dan perusahaan grup.
+- **Web /outlet/ › Penjualan & Pembelian**: user yang hanya punya hak Ubah (tanpa Buat) kini bisa mengubah faktur di web. Sebelumnya pencarian item dan
+  pilihan akun bayar / supplier ditolak.
+- **Web /outlet/ › Penjualan & Pembelian**: harga baris dan jumlah dibayar yang diketik dengan titik ribuan tidak lagi salah terbaca (mis. 150.000
+  menjadi Rp 150).
+- **Web /outlet/ › Penjualan & Pembelian**: harga yang tidak bisa dibaca (mis. "5,5,5") tidak lagi tersimpan sebagai 0; Simpan menolak sampai
+  angkanya diperbaiki.
+- **Web /outlet/ › Closing Harian** (sub-tab **Kas** dan **Atur**): angka yang diketik dengan titik ribuan kini terbaca benar di **Hitung per
+  pecahan** (jumlah lembar dan **Atau isi total langsung**), **Jumlah setoran**, dan **Batas selisih kas**. Dulu "500.000" tersimpan Rp 500,
+  **Jumlah setoran** "1.000.000" tersimpan Rp 0 tanpa pesan, total "1.250.000" ditolak "Isi kas fisik dulu.", dan **Batas selisih kas** "1.000.000"
+  tersimpan kosong (tanpa batas). Isian yang bukan angka (mis. "Rp 500.000", jumlah lembar "5 lbr" atau "2,5", **Batas hitung terlambat** "tiga")
+  kini ditolak dengan pesan, tidak lagi dibaca 0 atau "tanpa batas".
+- **Web /outlet/ › Closing Harian › Kas**: **Tutup Kas** kini bekerja seperti desktop. Kas fisik dan setoran yang diubah di layar disimpan dulu,
+  angka kas dimuat ulang dari server, lalu pertanyaan **Tutup Kas?** menyebut kas fisik, kas seharusnya, selisih, dan dokumen yang akan dibuat (Kas
+  Masuk / Kas Keluar selisih, Transfer setoran, dokumen dari Uang per Shift) atau "Tidak ada dokumen yang dibuat.". Uang per Shift yang masih
+  bermasalah menghentikannya dengan pesan (perbaiki di desktop, Closing Kas). **Batal** di pertanyaan itu tidak menutup kas, tetapi angka yang diubah
+  sudah tersimpan; bila penutupan gagal (mis. sinyal putus), layar menampilkan angka yang sudah tersimpan itu. Dulu yang ditutup selalu angka yang
+  terakhir disimpan, dan ketikan yang belum disimpan lewat **Simpan kas** diabaikan. Selama Tutup Kas berjalan, isian kas dan tombol **Simpan kas**
+  terkunci, jadi setoran tidak bisa berubah di tengah jalan, dan pindah menu sebentar tidak menghapus ketikan di layar lain (mis. Atur). Selama
+  **Simpan kas** pun layar Kas terkunci (tombolnya menulis "Menyimpan…" / "Menutup kas…"), dan hasil Simpan kas / Buka Kembali tidak lagi memindah
+  layar yang sementara itu Anda buka. Pesannya menyebut tanggal (mis. "Kas 11/12/2026 ditutup."), dan **Tutup Transaksi** tidak lagi menghapus ketikan di layar lain yang dibuka
+  selagi ditunggu. Angka kas di layar dan angka di
+  pertanyaan ditulis sampai sen (mis. "selisih Rp 62.337,5"); dulu dibulatkan, sehingga selisih Rp 0,4 tertulis "Rp 0" padahal dokumen selisihnya
+  tetap dibuat. Dengan **Batas selisih kas** 0, selisih berapa pun kini merah
+  (melebihi batas), sama dengan peringatannya; dulu kuning. **Sisa kas sesudah setoran** kini menulis "setoran bukan angka" bila setorannya tidak
+  terbaca; dulu setoran itu dihitung 0.
+- **Web /outlet/ › Penerimaan Piutang, Pembayaran Utang, Retur Penjualan, Retur Pembelian, Kas Masuk, Kas Keluar & Transfer**: jumlah atau qty
+  yang tidak bisa dibaca (mis. "Rp 200.000", "dua") tidak lagi membuat dokumen, barang, atau baris itu diam-diam tidak ikut disimpan; **Simpan**
+  menolak dengan pesan yang menyebut nomor dokumen, nama barang, atau nomor barisnya (mis. "Baris 2: jumlah tidak valid. Tulis angka, mis.
+  25.000."). Ketikan itu kini tetap tampil saat form dibangun ulang (pindah menu lalu kembali, **Tambah baris**, **Hapus**); dulu tampak kosong
+  padahal Simpan menolaknya.
+- **Web /outlet/ › Penerimaan Piutang & Pembayaran Utang**: sisa dokumen yang bersen (mis. Rp 62.337,5) kini tampil lengkap dengan sennya, juga di
+  sisa per konsumen / supplier, total, dan pertanyaan Simpan. Dulu tampil dibulatkan (Rp 62.338), sehingga angka yang terlihat ditolak "melebihi
+  sisa" atau menyisakan sen.
+- **Web /outlet/ › Transfer Keluar, Permintaan transfer, Item Masuk & Item Keluar**: qty atau harga yang tidak bisa dibaca (mis. "dua") kini tetap
+  tampil apa adanya saat daftar dibangun ulang (**Hapus**, tambah item, pindah menu lalu kembali); dulu berubah menjadi "NaN". **Kirim** /
+  **Simpan** menolaknya dengan pesan "Gula Pasir: qty tidak valid. Tulis angka, mis. 2."; dulu "Isi qty lebih dari 0 untuk Gula Pasir.".
+- **Web /outlet/ › Retur Penjualan & Retur Pembelian**: qty yang persis sama dengan sisa yang bisa diretur kini diterima untuk satuan desimal (mis.
+  faktur 2,3 kg, sudah diretur 0,3 kg, retur 2 kg). Dulu ditolak "melebihi yang bisa diretur (2 kg)".
+- **Web /outlet/ › Penjualan & Retur**: total, sisa, dan jumlah yang bersen di form ditulis persis (mis. "Rp 49.549,5"), seperti desktop dan
+  form Pembelian. Dulu dibulatkan ke rupiah, sehingga mengetik angka yang terlihat sebagai jumlah dibayar ditolak "melebihi total faktur".
+- **Web /outlet/ › Retur Penjualan & Retur Pembelian**: retur sebagian bernilai besar yang bagiannya jatuh persis di setengah sen (mis. faktur
+  Rp 8.905.336 untuk 6,4 kg, retur 6,3 kg) kini tersimpan. Dulu web menghitungnya kurang satu sen, lalu Simpan ditolak "Pilih akun kas / bank
+  untuk uang yang dikembalikan (0,01) …" tanpa pilihan akun di layar.
+- **Web /outlet/ › Penjualan & Pembelian**: cetak sesudah simpan yang gagal (sinyal putus atau tanpa hak cetak) tidak lagi membiarkan form terbuka,
+  sehingga faktur tidak tersimpan dua kali bila Simpan ditekan lagi. Tawaran cetak dan tombol cetak di daftar hanya tampil bagi pemegang hak cetak.
+- **Web /outlet/ › Penjualan**: mengubah faktur kini memperlakukan pembulatan seperti desktop: pembulatan otomatis ikut total baru, pembulatan yang
+  diisi manual (mis. dari import Quinos / Excel) jumlahnya tetap, dan total tersimpan sama dengan yang tampil. Faktur yang lunas di faktur tetap lunas
+  mengikuti total baru; dulu jumlah dibayar lama tetap dan sisanya jadi piutang.
+- **Web /outlet/ › Penjualan & Pembelian**: saat mengubah faktur, mengganti tanggal kini ikut menggeser jatuh tempo yang masih bawaan, sama dengan
+  desktop (Penjualan: juga saat konsumen berganti); dulu jatuh tempo lama tetap dan tanggal sesudahnya ditolak. Jatuh tempo yang diubah sendiri tetap;
+  di Penjualan, bila jatuh sebelum tanggal faktur yang baru, Simpan menolak: ubah jatuh temponya lewat desktop.
+- **Web /outlet/ › Penjualan**: mengubah faktur dari Pesanan Penjualan yang qty-nya melebihi sisa pesanan kini menanyakan "Simpan tetap?"
+  (**Lanjut** / **Batal**), seperti desktop. Sebelumnya pertanyaan itu tampil sebagai pesan gagal dan fakturnya tidak bisa disimpan dari web.
+- **Pembelian** (desktop): faktur yang sudah ada, dibuka tanpa hak **Lihat Harga di Pembelian & Retur Pembelian** lalu hak itu diberikan sebelum
+  disimpan, tidak lagi tersimpan dengan harga Rp 0 dan tanpa pembayaran. Form tetap tanpa harga dan simpan memakai harga, potongan, pembulatan, dan
+  pembayaran tersimpan; tutup lalu buka lagi faktur untuk melihat dan mengubah harga. Form Pembelian di web juga begitu.
+- **Pembelian** (desktop dan **Web /outlet/ › Pembelian**): faktur baru yang dibuka tanpa hak **Lihat Harga di Pembelian & Retur Pembelian** lalu
+  hak itu diberikan sebelum Simpan, tidak lagi tersimpan dengan baris berharga Rp 0: selama form tanpa harga, baris memakai harga otomatis dan faktur
+  dicatat sebagai utang, seperti tanpa hak itu. Bila jabatannya tidak punya hak **Lihat Harga Modal di Pembelian & Item**, baris tanpa kesepakatan
+  supplier ditolak dengan pesan yang menyebut itemnya, hak yang kurang, dan jalan keluarnya: tutup lalu buka lagi form, lalu isi harganya.
+- **Pembelian** (desktop): faktur yang harganya tidak termuat karena hak **Lihat Harga di Pembelian & Retur Pembelian** berubah sejak form dibuka kini
+  diberi tahu sekali dan ditandai di judul form; harga, potongan, pembulatan, dan pembayaran dikunci dan simpan memakai yang tersimpan. Sebelumnya form
+  menampilkan harga 0 yang bisa ikut tersimpan.
+- **Web /outlet/ › Pembelian**: **Supplier** faktur yang sudah ada Pembayaran Utang atau retur terkunci sejak form dibuka, sama dengan desktop.
+  Mengosongkan supplier faktur yang sudah dibayar kini juga ditolak, sama dengan menggantinya.
+- **Web /outlet/ › Penjualan**: saat mengubah faktur, **Pelanggan / meja** terkunci bila faktur dari pesanan, sudah ada pelunasan / retur, atau
+  punya baris dari kiriman, sama dengan desktop, dengan keterangan di bawah isian. Kunci karena kiriman lepas bila semua baris kirimannya dihapus.
+- **Web /outlet/ › Penjualan**: faktur yang sudah ada retur, atau sudah ada pelunasan saat Pengaturan Perusahaan › Penjualan › Faktur yang sudah
+  dibayar = **Tidak boleh (hapus dulu pelunasannya)**, kini langsung diberi tahu di atas form dan tidak bisa disimpan, sama dengan desktop. Faktur
+  lain yang sudah dilunasi menampilkan batas totalnya, mis. "Sudah dilunasi Rp 50.000: total tidak boleh di bawah Rp 50.000."
+- **Web /outlet/ › Penjualan**: item harga bebas (harga jual 0 di master Item dan tidak ada di daftar harga) yang harganya masih kosong kini ditolak
+  saat Simpan ("Isi harga … (item harga bebas)."), juga bagi pemegang hak harga; sebelumnya barisnya bisa tersimpan Rp 0. Barisnya kini bertanda
+  "harga bebas".
+- **Web /outlet/ › Penjualan & Pembelian**: hasil cari item yang datang terlambat tidak lagi menimpa hasil pencarian terakhir.
+- **Web /outlet/**: jawaban **Ubah** yang lambat (mis. sinyal lemah) tidak lagi menimpa form **Baru** atau form **Ubah** lain yang Anda buka
+  sementara itu, dan tidak lagi memindahkan Anda dari layar lain ke form itu. Ini juga berlaku untuk **Ubah** di daftar Transfer Keluar dan
+  Permintaan transfer: jawaban yang tiba sesudah Anda mulai mengisi form transfer tidak menimpa isiannya.
+- **Web /outlet/** (semua form dokumen, juga **Transfer Keluar** dan **Permintaan transfer**): selama **Simpan** / **Kirim** berjalan seluruh form
+  terkunci, tombol dan isiannya, juga bila Anda pindah tab lalu kembali ke form. Dokumen tidak tersimpan dua kali, dan ketikan sesudah Simpan tidak
+  lagi hilang diam-diam saat form ditutup.
+- **Web /outlet/ › Transfer Keluar & Permintaan transfer**: kiriman yang jawabannya baru tiba sesudah ganti cabang atau keluar tidak lagi
+  mengosongkan form yang sedang Anda isi. Sesudah ganti cabang hasilnya ("Transfer keluar dikirim." atau pesan gagal) tetap tampil untuk Anda;
+  sesudah keluar tidak. Selama kiriman berjalan, **Ubah** transfer atau permintaan lain ditolak ("Tunggu simpan selesai."). Ganti cabang kini juga
+  menutup form transfer yang belum dikirim, sama dengan form dokumen lain.
+- **Web /outlet/ › Transfer Keluar, Transfer Masuk & Permintaan transfer**: menyimpan perubahan transfer atau permintaan yang sudah diubah orang lain
+  (di HP atau komputer lain) sejak Anda membukanya kini ditolak, sama dengan form dokumen lain: "… sudah diubah … sejak Anda membukanya. Perubahan Anda
+  belum disimpan: tutup lalu buka ulang datanya untuk melihat isi terbaru." Sebelumnya perubahan orang itu tertimpa diam-diam. Pada **Ubah** tanggal /
+  catatan Transfer Masuk, daftarnya langsung dimuat ulang: tekan **Ubah** lagi.
+- **Web /outlet/ › Closing Harian**: jawaban **Tutup Transaksi** dan **Release** Opname Harian yang tiba sesudah ganti cabang atau keluar tidak lagi
+  memunculkan pertanyaan "Periksa dulu" / "Belum semua dihitung"; dulu menjawabnya bisa menutup tanggal atau me-Release dokumen di cabang yang sedang
+  dibuka. Judul pertanyaannya kini menyebut tanggal (Tutup Transaksi) atau nomor dokumen (Release). Bila Anda ganti cabang selagi hitungan yang belum
+  terkirim masih dikirim, Tutup Transaksi / Release kini tidak dikirim dan HP memberi tahu ("… belum ditutup / belum di-Release: cabang diganti selagi
+  hitungan dikirim."); dulu Tutup Transaksi, dan Release yang hitungannya berhasil terkirim, tetap dikirim atas nama cabang yang baru dipilih: gagal
+  ("Gagal (404).") atau dijalankan untuk tanggal / dokumen di cabang itu.
+- **Web /outlet/ › Closing Harian & Opname Stock**: dokumen opname yang dibuka, dipilih, atau ditambah itemnya, yang jawabannya baru tiba sesudah ganti
+  cabang, tidak lagi tampil di cabang baru (hitungan di dokumen itu akan ditolak server). Begitu juga hasil **Simpan kas**, **Tutup Kas**, **Buka
+  Kembali Kas**, **Buka Kembali Transaksi**, dan **Simpan pengaturan** (Atur): pesannya tetap tampil, tetapi layar dan pengaturan cabang baru tidak
+  tersentuh. Di **Opname Stock**, dokumen yang terakhir Anda ketuk yang dibuka: ketukan sebelumnya yang baru dimuat belakangan (mis. menunggu
+  hitungan terkirim) tidak lagi menggantikannya, dan pindah layar selagi dokumen dimuat tidak lagi membawa Anda kembali ke lembar hitung.
+- Semua dokumen: baris yang terkirim dua kali dalam satu simpan kini ditolak dengan pesan "Ada baris yang dikirim dua kali. Tutup lalu buka ulang
+  dokumennya." Sebelumnya sebagian dokumen gagal dengan galat server.
+- **Web /outlet/**: dua pertanyaan yang muncul berdekatan (mis. tawaran cetak sesudah simpan dan pertanyaan simpan dokumen lain) kini tampil
+  bergantian; sebelumnya pertanyaan kedua menimpa yang pertama dan satu sentuhan menjawab keduanya.
+- **Web /outlet/**: **Keluar** kini juga menutup pertanyaan yang masih terbuka (dijawab Batal) serta dialog Revisi hitungan dan lembar user /
+  cabang. Simpan Penjualan / Pembelian yang jawabannya baru tiba sesudah keluar atau ganti cabang tidak lagi menanyakan apa pun (mis. tawaran cetak),
+  jadi pengguna berikutnya di HP yang sama tidak menjawab untuk dokumen pengguna sebelumnya. Pesan hasil simpan, berhasil maupun gagal, yang tiba
+  sesudah keluar juga tidak lagi tampil di layar masuk atau di layar pengguna berikutnya; begitu juga hasil **Batal** / **Hapus** dokumen,
+  **Terima** / **Ubah** / **Hapus** transfer, **Tutup Transaksi**, **Release**, Closing Kas (**Simpan kas** / **Tutup Kas** / **Buka Kembali Kas**),
+  **Buka Kembali Transaksi**, **Simpan pengaturan** (Atur), dan tambah item opname. Sesudah ganti cabang pesan itu tetap tampil untuk Anda.
+- **Web /outlet/**: isian yang terkunci kini tampak abu-abu, beda dari isian yang bisa diketik, mis. isian Closing Kas sesudah **Tutup Kas**,
+  lembar hitung Opname Harian yang tidak bisa Anda hitung lagi, harga tanpa hak harga, dan pelanggan / supplier yang dikunci.
+- **Web /outlet/ › Opname Harian**: saat sinyal putus, mengisi **Expired** lalu **Waste** pada item yang sama (atau sebaliknya) tidak lagi menghilangkan
+  isian yang pertama; keduanya terkirim saat sinyal kembali.
+- **Keamanan server**: komponen Microsoft yang dipakai untuk memeriksa login diperbarui untuk menutup celah yang bisa membuat server berhenti
+  melayani (CVE-2026-128145).
+
+### Perlu diperhatikan
+- Akun yang hanya punya hak menu desktop (tanpa hak layar HP seperti Closing Harian (Web)) kini bisa masuk ke web /outlet/ dan melihat menunya,
+  tetapi belum bisa membuka layarnya di HP. Hak tidak bertambah: data tetap dijaga hak masing-masing menu.
+- Di HP retur selalu dari satu faktur asal dan hanya memotong faktur itu; retur tanpa faktur asal, potong dokumen lain, Terima retur dari grup,
+  dan cetak nota retur tetap lewat desktop.
+- Pembulatan, Potongan & biaya, dan cetak pelunasan tetap lewat desktop; pelunasan yang memakainya tidak bisa diubah di HP.
+- Sumber dokumen selalu Otomatis (kas laci ikut Closing Harian). Kendaraan / job baris, baris biaya kiriman, Biaya Rutin, dan cetak tetap lewat desktop.
+- Kendaraan Item Keluar, cetak, dan Kartu Stok semua cabang tetap lewat desktop.
+- Mengetik harga dan potongan di web butuh hak Ubah Harga & Potongan Penjualan, kecuali harga item harga bebas (harga jual 0 di master Item dan tidak
+  ada di daftar harga); persetujuan atasan, jual ke perusahaan grup, dan pesanan tetap lewat desktop.
+- Membuka jurnal / dokumen asal dari baris, kolom Kendaraan dan Job, Export Excel, dan Cetak / Preview tetap lewat desktop.
+- Web hanya mencari dan melihat item: buat, ubah, duplikat, hapus, dan import item tetap lewat desktop.
+- Daftar harga jual di rincian item web tampil bila fitur Daftar Harga aktif dan jabatan punya hak Lihat **Daftar Harga Jual**.
+- Form web yang belum disimpan hilang saat **Keluar** (termasuk saat sesi berakhir) atau ganti cabang: simpan dulu sebelum keluar atau pindah cabang.
+- **Web /outlet/ › Penjualan & Pembelian**: faktur yang dulu dibuat atau diubah di web dengan harga atau jumlah dibayar bertitik ribuan (mis.
+  150.000) sebaiknya diperiksa harga dan pembayarannya: angka itu dulu terbaca Rp 150.
+- **Web /outlet/ › Closing Harian**: kas fisik, setoran, dan batas selisih kas yang dulu diisi di web dengan titik ribuan (sejak 1.0.40) sebaiknya
+  diperiksa: angka itu dulu terbaca jauh lebih kecil atau 0, dan batas selisih 1.000.000 ke atas tersimpan kosong (tanpa batas). Kas yang sudah
+  ditutup diperbaiki lewat **Buka Kembali Kas** (di desktop **Buka Kembali Kas…**), betulkan angkanya, lalu **Tutup Kas** lagi.
+- **Web /outlet/ › Penjualan**: faktur baru kini bawaannya lunas lewat akun kas penjualan, sama dengan desktop: kolom **Kasir & penjualan** di
+  Pengaturan Perusahaan › **Per Cabang**, selain itu **Akun kas/bank bawaan** di tab **Penjualan**, selain itu akun kas / bank pertama.
+  Sebelumnya faktur web tanpa akun bayar menjadi piutang: untuk penjualan kredit, pilih **— belum dibayar (piutang) —** di **Pembayaran**.
+  Pertanyaan Simpan kini menyebut pembayarannya, mis. "Lunas lewat 1-1000 · Kas."
+- **Web /outlet/ › Pembelian**: faktur baru mengikuti pembayaran bawaan desktop: akun di kolom **Pembelian & kas** (Pengaturan Perusahaan › **Per
+  Cabang**) bila diisi, selain itu **Pembayaran bawaan** di tab **Pembelian** (**Kredit (Utang)** = belum dibayar). Sebelumnya faktur pembelian web
+  tanpa akun bayar selalu menjadi utang. Pertanyaan Simpan menyebut pembayarannya.
+- **Web /outlet/ › Pembelian**: tombol **Ubah** kini tampil bagi jabatan yang punya hak Ubah Pembelian walau tanpa hak
+  **Lihat Harga Modal di Pembelian & Item**, sama dengan desktop (hak tidak bertambah). Tanpa hak **Lihat Harga di Pembelian & Retur Pembelian**,
+  harga, potongan, pembulatan, dan pembayaran tidak tampil dan simpan memakai yang tersimpan; baris baru berharga otomatis.
+- **Web /outlet/ › Pembelian**: Import dari (pesanan, faktur grup, salin, teks / file), terima dari grup, serta kendaraan di baris baru tetap lewat
+  desktop. Bila Pengaturan Perusahaan mewajibkan faktur dari Pesanan Pembelian, web hanya membuat faktur tanpa supplier atau mengubah faktur yang ada
+  tanpa mengisi atau mengganti supplier-nya.
+- Isian **Expired** / **Waste** dari HP saat sinyal putus sebelum pembaruan ini bisa tidak tersimpan. Sebelum **Tutup Transaksi**, cocokkan kedua kolom di
+  dokumen Opname Harian dengan barang yang benar-benar dibuang: isi lagi bila dokumen masih **Open**, atau betulkan lewat **Revisi…** bila sudah **Release**.
+
+### Diubah
+- **Web /outlet/** sekarang nyaman dibuka di **tablet** dan **browser komputer**, bukan hanya HP: isi halaman melebar, daftar dokumen berjajar
+  2–3 kolom, form dokumen dua kolom (Header di kiri, Detail dan Footer di kanan), dan di layar lebar menubar pindah ke samping kiri. Fungsi, hak,
+  dan alurnya sama di semua ukuran; tampilan di HP tidak berubah.
+
 ## 1.0.124 (9 Desember 2026)
 
 ### Perbaikan
