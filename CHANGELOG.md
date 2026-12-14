@@ -2,6 +2,36 @@
 
 Catatan perubahan tiap versi aplikasi desktop Pilar ERP. Installer: [Releases](https://github.com/NaviaAng/pilar-erp-installer/releases/latest) atau https://app.pilarsukses.com/unduh/.
 
+## 1.0.128 (14 Desember 2026)
+
+### Baru
+- **Laporan › Menu Laporan › Laba Rugi**: pilihan baru **Outlet vs Antar Perusahaan (Grup)**. Penjualan dan retur ke perusahaan satu grup usaha
+  (konsumen `GRP-…`) beserta HPP-nya tampil di kolom sendiri, terpisah dari penjualan outlet / konsumen, dengan kolom Total yang sama dengan
+  Laba Rugi biasa. Jurnal tidak berubah, jadi berlaku juga untuk periode lama.
+
+### Perbaikan
+- **Web /outlet/ › Opname Harian**: bila server menolak satu angka hitungan yang tertunda, angka lain yang sah tidak lagi ikut hilang. Yang sah tetap
+  terkirim, angka yang ditolak di layar kembali ke yang tersimpan, dan muncul daftar item yang ditolak beserta alasannya. Dokumen yang tidak bisa
+  diisi lagi (sudah di-Release, tanggal lewat) diberitahukan sekali, tidak dikirim berulang-ulang.
+- **Web /outlet/ › Opname Harian**: kelebihan desimal (Fisik, Expired, Waste) menurut **Desimal qty** di **Pengaturan Perusahaan › Persediaan**
+  langsung ditolak di layar.
+- **Web /outlet/ › Opname Harian**: hitungan tidak lagi dibuang bila server sedang sibuk atau dimulai ulang (mis. saat pembaruan): tetap di antrean
+  (**Server belum bisa menyimpan**) dan dikirim lagi sendiri.
+- **Web /outlet/**: **Tutup Transaksi** dan **Selesai hitung (Release)** tidak dilanjutkan bila hitungan tertunda yang dikirim dulu ditolak server:
+  periksa daftarnya, lalu ulangi.
+- **Web /outlet/ › Opname Stock**: daftar dokumen tidak lagi tertinggal di "Memuat…" sesudah halaman dimuat ulang selagi tanggal closing sedang dibuka;
+  dan menekan **Muat ulang** di daftar itu saat data hari tersebut masih dimuat tidak lagi membuat **Dashboard**-nya tertinggal di "Memuat…".
+- **Web outlet** (HP): hitungan opname yang belum terkirim tidak lagi ikut terkirim atas nama pengguna lain yang masuk di HP yang sama. Hitungan itu
+  dicatat milik pengisinya dan baru dikirim saat ia masuk lagi di HP ini. Sebelumnya bisa tersimpan atas nama pengguna berikutnya, atau ditolak lalu
+  hilang.
+
+### Perlu diperhatikan
+- **Web outlet** (HP): menekan **Keluar** selagi masih ada hitungan yang belum terkirim kini bertanya dulu (**Tetap Keluar** / **Batal**). Pengguna lain
+  di HP itu melihat strip "… hitungan milik … belum terkirim di HP ini": minta pemiliknya masuk di HP itu sebelum Release. Hitungan yang sudah lewat
+  batas waktu hitung, atau dokumennya sudah di-Release, tetap ditolak server.
+- **Web outlet** (HP): hitungan tertahan yang dibuat sebelum pembaruan ini belum bertanda pemilik, jadi dikirim atas nama pengguna pertama yang masuk di
+  HP itu sesudah pembaruan.
+
 ## 1.0.127 (12 Desember 2026)
 
 ### Baru
