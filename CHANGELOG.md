@@ -2,6 +2,18 @@
 
 Catatan perubahan tiap versi aplikasi desktop Pilar ERP. Installer: [Releases](https://github.com/NaviaAng/pilar-erp-installer/releases/latest) atau https://app.pilarsukses.com/unduh/.
 
+## 1.0.129 (20 Desember 2026)
+
+### Perbaikan
+- **Web Outlet › Dashboard**: daftar opname yang berjalan tidak ditampilkan lagi di **Perlu ditindak**. Dokumennya tetap bisa dibuka lewat **Opname** di **Aksi cepat**.
+- **Closing Harian › Closing Kas › Cetak Laporan Setoran** (sub-tab **Kas** dan **Pencocokan**): Laporan Setoran Harian kini **baru bisa dicetak sesudah Tutup Kas**.
+  Selama kas belum ditutup, tombolnya tampil tetapi mati, dan tooltip-nya menjelaskan alasannya. Sebelumnya outlet bisa mencetak setoran lalu meninggalkan kasnya
+  terbuka (di daftar Closing Harian kolom Kas tetap **Diisi**, bukan **Ditutup**).
+
+### Perlu diperhatikan
+- Sesudah **Buka Kembali Kas…**, tombol cetak mati lagi sampai kas ditutup ulang. Cabang yang belum punya akun kas laci (**Atur kas laci…**) tidak bisa Tutup Kas,
+  jadi tidak bisa mencetak Laporan Setoran sampai akunnya diatur.
+
 ## 1.0.128 (14 Desember 2026)
 
 ### Baru
