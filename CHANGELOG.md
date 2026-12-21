@@ -2,6 +2,46 @@
 
 Catatan perubahan tiap versi aplikasi desktop Pilar ERP. Installer: [Releases](https://github.com/NaviaAng/pilar-erp-installer/releases/latest) atau https://app.pilarsukses.com/unduh/.
 
+## 1.0.130 (21 Desember 2026)
+
+### Baru
+- **Dasbor admin › Backup › Backup per menit**: log transaksi database dikirim terus ke Object Storage (paling lama tiap 60 detik), ditambah
+  backup dasar tiap hari 03:00 WIB. Bila server rusak, data yang hilang paling banyak ±1 menit (sebelumnya sejak backup harian 04:30), dan
+  database bisa dipulihkan ke detik tertentu, misalnya sesaat sebelum data terhapus. Repositori terenkripsi; status arsip, rentang yang bisa
+  dipulihkan, daftar backup dasar, tombol **Backup dasar sekarang** dan **Uji koneksi** (juga memeriksa versioning bucket) ada di halaman itu.
+- **Dasbor admin › Ringkasan**: peringatan bila backup per menit berhenti, log transaksi menunggu dikirim lebih dari 10 menit, backup dasar
+  terlambat atau gagal, repositori tidak terbaca, atau versioning bucket mati. Sinyal detak baru `HEARTBEAT_PITR` untuk pemantau uptime luar.
+- **Dasbor admin › Backup › Backup per menit › Uji pulih otomatis**: tiap Minggu 05:00 WIB server memulihkan backup dasar terbaru + log
+  transaksi ke database sementara, memeriksa isinya (data sampai beberapa detik sebelum uji, jumlah baris tabel utama, isi repositori), lalu
+  menghapusnya. Hasil, data sampai jam berapa, dan lama pemulihan (perkiraan waktu pulih bila server rusak) tampil di kartu itu.
+- **Dasbor admin › Backup › Backup per menit › Pulihkan ke database baru**: pilih tanggal-jam (WIB, sampai detik), ketik kode 2FA, dan server
+  membuat database baru `pilar_erp_pulih_<tanggal_jam>` berisi data pada titik itu untuk diperiksa atau disalin datanya. Database yang
+  berjalan tidak disentuh; database pulihan dibuang otomatis setelah 7 hari.
+- **Dasbor admin › Ringkasan**: peringatan bila uji pulih gagal, terakhir lebih dari 8 hari lalu, atau belum pernah berjalan. Sinyal detak baru
+  `HEARTBEAT_RESTORE` untuk pemantau uptime luar.
+- **Dasbor admin › Backup › Pulihkan perusahaan dari paket**: penyedia aplikasi bisa mengembalikan seluruh data satu perusahaan ke isi Paket Ekspor
+  (paket di server atau berkas yang diunggah), tanpa menyentuh perusahaan lain. **Periksa & Pratinjau** menampilkan dokumen yang akan hilang atau kembali
+  ke isi paket tanpa mengubah apa pun; perusahaan yang belum ada di server dibuat dari paket dengan kode dan id aslinya (pindah server).
+- **Sistem › Data › Ekspor & Backup**: sebelum pemulihan, server otomatis membuat paket pengaman (**Sumber** *Pengaman*, **Pembuat** *Sebelum pemulihan*,
+  disimpan 30 hari) yang bisa dipulihkan untuk membatalkannya. Pemulihan tercatat di Log Aktivitas (aksi **Pulihkan Paket**) beserta alasannya.
+- **Dasbor admin › Backup › Backup per menit**: isian baru **Interval arsip** (1, 5, 15, 30, atau 60 menit; bawaan dan saran 1 menit). Interval
+  ini batas data yang bisa hilang bila server rusak; beban server hampir sama karena saat sepi tidak ada yang dikirim. Mengganti interval
+  cukup Simpan, tanpa backup dasar baru. Kartu Arsip WAL menampilkan interval yang sedang dipakai, dan Ringkasan memberi peringatan bila
+  interval di server belum sama dengan pengaturan.
+
+### Perbaikan
+- **Web /outlet/ › Opname Harian**: isian yang ditolak server tidak lagi hilang tanpa kabar bila Anda menekan **Keluar**, sesi berakhir, atau halaman dimuat
+  ulang selagi hitungan masih dikirim. Daftar **n isian tidak tersimpan** dicatat di HP itu untuk Anda dan tampil saat Anda masuk lagi; pengguna lain di HP
+  yang sama tidak melihatnya.
+
+### Perlu diperhatikan
+- Server perlu menjalankan `setup.sh` lagi (memasang pgBackRest). PostgreSQL direstart sekali (PC kasir terputus ±5–30 detik): pilih jam sepi.
+  Backup per menit baru berjalan setelah bucket Object Storage diatur di dasbor; cara memulihkan ada di `deploy/linux/README.md`.
+- Server perlu menjalankan `setup.sh` lagi (memasang jadwal uji pulih). **Pulihkan ke database baru** hanya bisa dipakai admin yang sudah
+  menyalakan 2FA. Mengganti database yang berjalan tetap lewat runbook SSH di `deploy/linux/README.md`, tidak dari dasbor.
+- Selama perusahaan dipulihkan, login dijawab *Perusahaan sedang dipulihkan dari backup. Coba lagi beberapa menit lagi.*, dan sesudahnya semua user
+  perlu login ulang. Password dan 2FA tetap yang berlaku sekarang; user yang dibuat sesudah paket hilang.
+
 ## 1.0.129 (20 Desember 2026)
 
 ### Perbaikan
