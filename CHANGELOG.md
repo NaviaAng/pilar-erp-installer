@@ -2,6 +2,20 @@
 
 Catatan perubahan tiap versi aplikasi desktop Pilar ERP. Installer: [Releases](https://github.com/NaviaAng/pilar-erp-installer/releases/latest) atau https://app.pilarsukses.com/unduh/.
 
+## 1.0.131 (23 Desember 2026)
+
+### Baru
+- **Akuntansi › Akun (COA)**: bagan akun kini punya kepala **7 Pendapatan di Luar Usaha**, **8 Beban di Luar Usaha**, dan **9 Pajak Penghasilan**,
+  masing-masing dengan sub-kelompok dan akunnya (60 akun baru di template): bunga deposito, rebate supplier, denda pajak, kerugian bencana,
+  biaya pembukaan outlet, PPh Badan, PPh Final, dan lain-lain.
+- **Template bagan akun per jenis usaha**: tiap jenis usaha mendapat akun khasnya di kepala 7, 8, dan 9. Contohnya subsidi promo aplikasi pesan-antar
+  untuk restoran dan kafe, komisi paket wisata untuk toko oleh-oleh, hibah usaha untuk UMKM, dan kerugian kecelakaan armada untuk pengangkutan.
+
+### Perlu diperhatikan
+- Perusahaan yang sudah berjalan mendapat akun kepala 7, 8, dan 9 otomatis sesuai jenis usahanya. Akun, saldo, dan jurnal lama tidak berubah. Kepala
+  yang kodenya sudah dipakai atau pernah dihapus di perusahaan itu dilewati; akunnya bisa ditambah sendiri lewat tombol **Template…**.
+- PPh Badan kini punya akun 9-1000. Bila tahun ini sudah memakai 6-3300, teruskan dulu sampai tutup tahun, lalu pindah ke 9-1000.
+
 ## 1.0.130 (21 Desember 2026)
 
 ### Baru
