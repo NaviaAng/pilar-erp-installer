@@ -2,6 +2,20 @@
 
 Catatan perubahan tiap versi aplikasi desktop Pilar ERP. Installer: [Releases](https://github.com/NaviaAng/pilar-erp-installer/releases/latest) atau https://app.pilarsukses.com/unduh/.
 
+## 1.1.0 (23 Desember 2026)
+
+### Baru
+- **Laporan › Laba Rugi** disusun ulang: **Pendapatan Usaha**, HPP, dan **Beban Usaha** berakhir di **TOTAL LABA (RUGI) USAHA**; pendapatan dan beban di luar usaha (akun kepala 7 dan 8)
+  berakhir di **TOTAL LABA (RUGI) DI LUAR USAHA**; lalu **LABA (RUGI) BERSIH**. Pajak penghasilan (kepala 9) tampil sendiri bila ada nilainya. Laba bersih tidak berubah.
+- **Sistem › Data Terhapus › Lihat**: isi dokumen yang sudah dihapus bisa dibuka tanpa memulihkannya, lengkap dengan keterangan siapa yang menghapus dan alasannya.
+- **Sistem › Data Terhapus › Hapus Permanen** (khusus admin): satu atau beberapa transaksi hilang total beserta mutasi stok dan jurnalnya, dan tidak bisa dipulihkan.
+- **Akuntansi › Akun (COA) › Hapus** bisa untuk banyak akun sekaligus (**Ctrl** / **Shift** + klik). Akun induk dihapus beserta sub-akunnya; akun yang masih dipakai dilewati dan disebut alasannya.
+
+### Perlu diperhatikan
+- **Laba Rugi**: akun kepala 7 tidak lagi masuk Total Pendapatan dan LABA KOTOR, dan kepala 8 dan 9 tidak lagi masuk Total Beban. **Analisa › Laba Rugi Tren & Rasio**, **Titik Impas**,
+  dan **Anggaran vs Realisasi** memakai pembagian yang sama, jadi margin dan titik impas perusahaan yang memakai akun itu bisa berubah.
+- **Akun (COA)**: akun yang dipakai Biaya Rutin, Kelompok Aset, Jenis Potongan, atau Biaya Dibayar di Muka kini tidak bisa dihapus. Akun yang sudah dihapus tidak dibuat lagi oleh pembaruan.
+
 ## 1.0.131 (23 Desember 2026)
 
 ### Baru
