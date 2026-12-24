@@ -2,6 +2,22 @@
 
 Catatan perubahan tiap versi aplikasi desktop Pilar ERP. Installer: [Releases](https://github.com/NaviaAng/pilar-erp-installer/releases/latest) atau https://app.pilarsukses.com/unduh/.
 
+## 1.1.1 (24 Desember 2026)
+
+### Baru
+- **Sistem › Pengaturan Perusahaan › Akuntansi › Akun bawaan sistem**: fungsi **Selisih pembulatan** dan **Selisih kas (Closing Harian)** kini boleh
+  memakai akun yang sama. Pilih akun yang sama di kedua baris, maka pembulatan faktur, pelunasan, dan jurnal langsung masuk ke akun selisih kas dan
+  tidak perlu direklas tiap bulan. Akun Selisih Pembulatan yang lama menjadi akun biasa dan boleh dinonaktifkan; saldo lamanya tidak ikut pindah.
+  Fungsi lain tetap satu akun untuk satu fungsi.
+- **Akuntansi › Akun (COA)**: kolom **Akun Sistem** menampilkan kedua fungsi bila satu akun dipakai dua fungsi (mis. `SELISIH_KAS, PEMBULATAN`).
+- **Laporan › Neraca**: pilihan **Per Bulan (N Bulan Terakhir)** menampilkan posisi tiap akhir bulan dalam kolom berdampingan.
+
+### Perbaikan
+- **Akuntansi › Akun (COA) › Hapus**: akun yang hanya tersisa di jurnal penutup periode yang sudah dibuka kembali, atau di saldo awal akun yang sudah dikosongkan, kini bisa dihapus dan
+  bisa dijadikan akun induk. Dulu ditolak "Akun sudah dipakai jurnal" padahal Buku Besarnya kosong.
+- **Akuntansi › Akun (COA) › Hapus**: pesan penolakan menyebut nomor dan tanggal jurnalnya. Bila yang tersisa hanya dokumen batal atau terhapus, pesannya menyebut nomor dokumen itu dan
+  cara melepasnya lewat **Data Terhapus**.
+
 ## 1.1.0 (23 Desember 2026)
 
 ### Baru
