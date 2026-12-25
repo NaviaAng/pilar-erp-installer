@@ -2,6 +2,21 @@
 
 Catatan perubahan tiap versi aplikasi desktop Pilar ERP. Installer: [Releases](https://github.com/NaviaAng/pilar-erp-installer/releases/latest) atau https://app.pilarsukses.com/unduh/.
 
+## 1.1.3 (25 Desember 2026)
+
+### Baru
+- **Cetak ▾ › Bagikan ke WhatsApp (PDF)**: cetakan dibuat jadi PDF, disalin, lalu WhatsApp dibuka ke nomor tujuan; tinggal tempel (Ctrl+V) dan Kirim.
+- **Web outlet**: tombol **Bagikan** di sebelah cetak struk mengirim struk sebagai gambar lewat menu Bagikan HP (pilih WhatsApp).
+- Web outlet (HP) › Menu › Sistem: **User** (tambah, ubah, Reset 2FA), **Jabatan & Hak Akses** (tambah, ubah, hapus, atur hak per menu), dan
+  **Hak Akses Grup** (bandingkan dan samakan jabatan antar perusahaan satu grup) sekarang bisa dipakai tanpa membuka desktop. Hak aksesnya sama dengan di desktop.
+
+### Perbaikan
+- Web outlet (HP dan browser komputer): semua layar ditata ulang dengan satu bentuk. Judul layar dan tombol **Baru** di atas, isian dalam kartu berjudul, status berupa
+  label berwarna berisi kata, dan tombol **Simpan** menempel di tepi bawah. Tombol akun pindah dari kanan bawah ke kanan atas, sehingga tidak menutupi isi.
+- Web outlet: isian baris Penjualan, Pembelian, Kas Masuk / Keluar, dan Item Masuk / Keluar sekarang berlabel (Qty, Harga, Potongan, Keterangan, Jumlah).
+- Web outlet: tulisan tombol **Batal** dan **Hapus** di daftar transaksi sulit dibaca (gelap di atas merah tua).
+- Web outlet, Kas Masuk / Keluar › **Ubah**: menghapus baris yang sudah tersimpan menampilkan tulisan "null" di antara baris.
+
 ## 1.1.2 (25 Desember 2026)
 
 ### Baru
