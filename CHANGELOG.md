@@ -2,6 +2,24 @@
 
 Catatan perubahan tiap versi aplikasi desktop Pilar ERP. Installer: [Releases](https://github.com/NaviaAng/pilar-erp-installer/releases/latest) atau https://app.pilarsukses.com/unduh/.
 
+## 1.1.2 (25 Desember 2026)
+
+### Baru
+- **Menu akun › Hak Akses Saya**: tiap user bisa melihat hak yang dimilikinya di perusahaan ini, semua atau per menu (langsung ke menu yang sedang terbuka).
+  **Salin Semua Hak** menyalinnya sebagai teks untuk dikirim ke admin lewat WhatsApp atau email, lengkap dengan nama dan kode perusahaan, cabang, dan
+  jabatan. Hak yang tidak dimiliki tidak ditampilkan.
+- **Sistem › Hak Akses Grup** (Admin, perusahaan yang punya grup usaha): bandingkan satu jabatan di semua perusahaan grup, lalu samakan haknya sekaligus.
+  Perusahaan lain dihubungkan sekali dengan login Admin-nya. Tiap perubahan diperiksa dulu; hak yang dicabut tampil terpisah dan tidak tercentang.
+
+### Perbaikan
+- **Stok Opname › Cetak Selisih Opname Harga Jual**: hanya item yang berselisih yang tercetak; kakinya tetap menyebut jumlah item dihitung dan berselisih.
+- **Keamanan login**: batas jumlah percobaan login, ganti password kedaluwarsa, dan daftar perusahaan per alamat IP kini berlaku untuk semua
+  bentuk alamat permintaan. Sebelumnya alamat yang diberi garis miring di akhir tidak ikut dihitung batas itu.
+- Judul dialog **Jabatan** menyebut nama dan kode perusahaan, supaya hak tidak diatur di perusahaan yang salah.
+
+### Perlu diperhatikan
+- Template salinan yang dibuat sendiri dari cetakan selisih (mis. berakhiran "(ubahan)") masih mencetak semua item; pakai template bawaan.
+
 ## 1.1.1 (24 Desember 2026)
 
 ### Baru
