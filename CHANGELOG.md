@@ -2,6 +2,249 @@
 
 Catatan perubahan tiap versi aplikasi desktop Pilar ERP. Installer: [Releases](https://github.com/NaviaAng/pilar-erp-installer/releases/latest) atau https://app.pilarsukses.com/unduh/.
 
+## 1.1.4 (26 Desember 2026)
+
+### Baru
+- **Dasbor admin › Backup**: peringatan bila foto dan PDF lampiran dokumen tersalin ke tujuan backup tanpa enkripsi.
+- **Web outlet**: semua daftar kini satu bentuk: tabel di layar lebar dan kartu di HP, dengan kolom cari, saringan, pilihan rentang tanggal, dan halaman
+  berisi 5, 10, 25, atau 50 baris (bawaan 10, diingat per layar).
+- **Web outlet**: tindakan per baris (Lihat, Ubah, Cetak, Bagikan, Riwayat, Salin, Batal, Hapus) ada di menu **⋯** di kanan baris; menu **⋯** di atas daftar
+  berisi **Salin semua** untuk ditempel di Excel. Yang tampil mengikuti hak jabatan.
+- **Web outlet**: di layar lebar menu yang sama dengan desktop tampil di samping kiri, dengan kolom **Cari menu** di atas.
+- **Web outlet › Transfer Keluar** dan **Permintaan Transfer**: dibuka sebagai daftar; tekan **Baru** untuk membuka formnya.
+- **Web outlet › Closing**: daftar hari closing bisa dicari dan dibuka untuk rentang tanggal lain, paling lama 3 bulan.
+- **Web outlet › Akuntansi › Jurnal Umum**: membuat, mengubah, menyalin, membatalkan, menghapus, dan memulihkan jurnal kini bisa dari HP, dengan aturan yang sama seperti desktop.
+- **Web outlet › Akuntansi › Akun (COA)**: bagan akun berbentuk pohon, tambah dan ubah akun, hapus banyak akun sekaligus, dan menambahkan akun dari template per jenis usaha.
+- **Web outlet › Akuntansi › Anggaran**: mengisi anggaran per akun per bulan, termasuk menempel blok angka dari Excel.
+- **Web outlet › Akuntansi › Saldo Awal Akun, Stok, Piutang, dan Utang**: keempat saldo awal bisa diisi, diubah, dan dihapus dari HP. Bukti Saldo Awal Stok bisa dicetak.
+- **Web outlet › Akuntansi › Kunci & Tutup Buku**: mengunci transaksi per cabang, memeriksa dan menutup periode, menutup beberapa bulan sekaligus, dan membuka kembali periode.
+- **Web outlet › Akuntansi › Buku Besar**: baris bisa diketuk untuk membuka dokumen asalnya, dan hasilnya bisa dicetak atau diunduh ke Excel (hak **Salin Semua**).
+- **Web outlet › Kiriman Kontainer**: daftar, order baru, ubah, dan lihat kiriman kini bisa dari HP, termasuk rincian tagihan, biaya perkiraan, titik
+  bongkar, tahap, laba, dan dokumennya. Cabang tujuan bisa mengisi tanggal diantar dan surat jalan.
+- **Web outlet › Kiriman Kontainer › Catat Biaya**: biaya kiriman bisa dicatat dari HP, dibayar dari kas / bank atau sebagai utang ke supplier.
+- **Web outlet › Packing List Kapal**: menyusun daftar muatan kapal dari HP: tambah baris, pasang kiriman yang belum dijadwalkan, import dari Excel
+  atau teks, tempel nomor kontainer, lalu tutup daftar, Berangkat, dan Tiba.
+- **Web outlet › Kiriman Kontainer** dan **Packing List Kapal**: surat jalan dan daftarnya bisa dicetak A4, dan faktur penjualannya bisa dibuat
+  langsung dari sana.
+- **Web outlet › Lokasi**, **Kapal**, **Jenis Kontainer**, dan **Komponen Biaya**: bisa dilihat, ditambah, dan diubah dari HP.
+- **Web outlet › Akuntansi › Aset Tetap**: daftar aset, aset baru, ubah, dan hapus kini bisa dari HP, lengkap dengan jadwal penyusutan dan jurnal perolehan yang
+  dihitung selagi mengisi.
+- **Web outlet › Aset Tetap › Ubah Estimasi**: jadwal sekarang dan sesudah perubahan tampil bersebelahan per bulan.
+- **Web outlet › Akuntansi › Kelompok Aset**: menambah, mengubah, dan menghapus kelompok beserta akun jurnalnya.
+- **Web outlet › Akuntansi › Penyusutan**: posting per bulan atau sekaligus s/d bulan tertentu, isian pemakaian, lihat dokumen, dan batalkan.
+- **Web outlet › Akuntansi › Pelepasan Aset**: menjual atau menghapus aset dengan laba / rugi dan jurnalnya, juga ubah, batal, hapus, dan pulihkan. Bisa
+  dibuka langsung dari **Aset Tetap** lewat **Lepas**.
+- **Web outlet › Sistem › Pengaturan Perusahaan**: semua tab desktop kini bisa dibuka dan diubah dari HP atau browser, termasuk logo, grup usaha, akun bawaan
+  sistem, pengaturan per cabang, dan target penjualan. Contoh angkanya langsung mengikuti pilihan pembulatan.
+- **Web outlet › Sistem › Cabang**: menambah dan mengubah cabang dari HP, lengkap dengan daftar harga bawaan, investasi, jumlah shift, dan Bank EDC.
+- **Web outlet › Sistem › Izin Backdate**: memberi dan menghapus izin backdate dari HP, dengan tanda **Berlaku** atau **Lewat** di daftarnya.
+- **Web outlet › Sistem › Pengaturan Cetak**: kepala cetakan, margin struk, dan judul tanda tangan bisa diatur dari HP.
+- **Web outlet › Hak Akses Grup**: pratinjau **Samakan…** bisa dicari, dan perusahaan yang belum dihubungkan disebut di perbandingan.
+- **Web outlet › Kas & Bank › Saldo Rekening Koran**: saldo akhir bulan per akun, penjelasan selisih, dan hapus saldo kini bisa dari HP, sama seperti desktop.
+- **Web outlet › Kas & Bank › Rekonsiliasi Bank**: mencocokkan mutasi bank dengan baris jurnal, Saran Otomatis, Catat Selisih, Lepas Cocok, Selesai, dan Buka Kembali
+  kini bisa dari HP. Dokumen asal baris jurnal bisa dibuka dari daftarnya.
+- **Web outlet › Kas Masuk, Kas Keluar, Transfer Kas**: kini ada **Salin**, **Pulihkan**, **Cetak**, pilihan **Sumber**, akun biaya transfer, kendaraan, dan job. Dokumen
+  yang punya baris biaya kiriman juga bisa diubah.
+- **Web outlet › Kas Masuk, Kas Keluar, Transfer Kas**: tanpa hak Ubah, Batal, atau Hapus, tindakannya bisa disetujui atasan di HP itu, sama seperti desktop.
+- **Web outlet › Bantuan › Tutorial**: semua topik Tutorial kini bisa dibaca di HP, lengkap dengan pencarian di semua topik, sorotan kata, daftar **Bagian topik**, dan diagram
+  yang bisa diperbesar atau dibuka di layar besar.
+- **Web outlet › Tanya AI** dan **Advanced AI**: bertanya ke asisten AI dari HP, termasuk melampirkan foto atau tangkapan layar. Haknya sama dengan di desktop.
+- **Web outlet › Bantuan**: ada **Shortcut**, **Riwayat Versi**, dan **Informasi Sistem** (uji koneksi dan salin untuk support).
+- **Web outlet › Profil Saya**: mengganti foto, status, dan pesan status, serta menyalakan 2FA, membuat kode cadangan baru, dan mematikan 2FA.
+- **Web outlet › Ganti Password** dan **Hak Akses Saya**: hak bisa dilihat per menu lalu disalin untuk dikirim ke admin.
+- **Web outlet › Admin Platform**: untuk penyedia aplikasi, menunya membuka dasbor admin di tab baru.
+- **Web outlet › Persediaan › Item**: item bisa dibuat, diubah, diduplikat, dan dihapus dari HP, dengan isian yang sama seperti desktop: satuan konversi,
+  pecah stok, resep atau komponen beserta Est. HPP dan margin, objek pajak, akun, dan Koreksi satuan dasar. Rinciannya juga menampilkan kelas Moving Index
+  per cabang.
+- **Web outlet › Persediaan › Satuan** dan **Rak**: menambah, mengubah, menonaktifkan, dan menghapus kini bisa dari HP.
+- **Web outlet › Persediaan › Moving Index**: ringkasan kelas per cabang dengan grafik, rincian per item, perbandingan antar cabang, dan perubahan kelas.
+  Hitung ulang dan Kunci Kelas (satu atau beberapa item sekaligus) juga bisa dari HP.
+- **Web outlet › Kartu Stok**: bisa untuk semua cabang sekaligus, membuka dokumen dari baris kartu, mencetak, dan mengunduh Excel.
+- **Web outlet › Item Masuk** dan **Item Keluar**: satuan bisa dipilih per baris, stok dan total langsung tampil saat mengetik, kendaraan bisa dipilih di
+  Item Keluar, dan buktinya bisa dicetak (struk 80 mm, A4, A5) atau dibagikan dengan atau tanpa harga menurut hak cetak Anda.
+- **Web outlet › Pembelian › Import dari**: faktur pembelian di HP bisa diisi dari Pesanan Pembelian, faktur perusahaan satu grup, faktur lama, teks yang
+  ditempel, CSV, atau Excel. Penjualan grup yang menunggu diterima tampil di atas daftar.
+- **Web outlet › Pembelian › Pesanan Pembelian**: membuat, mengubah, menutup, membatalkan, dan mencetak pesanan dari HP, serta menyalin teksnya untuk WhatsApp.
+- **Web outlet › Pembelian**: daftar dengan kolom yang sama seperti desktop, rincian pembayaran, salin jadi faktur baru, buat retur, pulihkan, cetak dengan atau
+  tanpa harga, kolom Kendaraan, dan supplier baru langsung dari form.
+- **Web outlet › Retur Penjualan dan Retur Pembelian**: retur tanpa faktur asal, potong piutang / utang dokumen lain, Terima retur dari grup, pulihkan, serta
+  cetak dan bagikan nota.
+- **Web outlet › Penerimaan Piutang dan Pembayaran Utang**: Pembulatan, Potongan & biaya (termasuk bukti potong), Uang di rekening, dan pilihan Semua cabang.
+- **Web outlet › Dashboard**: kini memuat angka yang sama dengan desktop: penjualan hari ini dan bulan ini, laba kotor, pembelian, kontainer belum diantar,
+  dokumen kendaraan, item terlaris, dan stok di bawah minimum. Yang tampil mengikuti hak jabatan dan fitur perusahaan.
+- **Web outlet › Dashboard**: ada **Akses Cepat** seperti di desktop, kartu ucapan yang belum dibuka, dan kartu **Mulai Pakai** untuk perusahaan baru.
+- **Web outlet › Tim**: status rekan, cabang, menu terakhir, serta jam aktif dan idle hari ini. Tab **Perangkat** menampilkan login per perangkat, grafik waktu
+  seharian, dan tombol untuk mengeluarkan perangkat.
+- **Web outlet › Mulai Pakai**: 12 langkah menyiapkan perusahaan dengan statusnya, tombol **Buka**, dan **Tandai selesai**.
+- **Web outlet › Ucapan & Berita**: membaca ucapan, melihat dan menyimpan gambarnya, memberi suka, berkomentar, dan membalas.
+- **Web outlet › Kas & Bank › Biaya Rutin**: jadwal biaya, Catat, Catat Sekaligus, Lewati, dan Batal Lewati kini bisa dari HP, sama seperti desktop.
+- **Web outlet › Kas & Bank › Tagihan Biaya**: membuat, mengubah, menyalin, membatalkan, menghapus, dan memulihkan tagihan kini bisa dari HP, termasuk Import dari
+  biaya kiriman.
+- **Web outlet › Tagihan Biaya › Bayar**: melunasi satu tagihan langsung dari daftarnya, penuh atau sebagian.
+- **Web outlet › Kas & Bank › Biaya Dibayar di Muka**: mencatat sewa atau asuransi di muka, melihat jadwal pembebanannya, Hentikan, dan Batal Hentikan kini bisa dari HP.
+- **Web outlet › Kas & Bank › Amortisasi**: melihat, memposting (termasuk beberapa bulan yang tertinggal), dan membatalkan amortisasi kini bisa dari HP.
+- **Web outlet › Cetak**: selain struk 80 mm, dokumen kini bisa dicetak sebagai lembar **A4** atau **A5** (setengah A4) lewat dialog cetak peramban, atau disimpan sebagai
+  PDF dari dialog itu. Isinya sama dengan template bawaan desktop: jumlah item, total, terbilang, catatan, dan kotak tanda tangan.
+- **Web outlet › Cetak**: tersedia pilihan **Tanpa harga** dan **Dengan harga** sesuai hak cetak jabatan. Stok Opname juga punya cetakan
+  **Harga jual (tanpa harga pokok)**, sama dengan desktop.
+- **Web outlet**: dokumen yang dibuka dari laporan, Buku Besar, atau Kartu Stok kini bisa langsung dicetak. Pesanan Penjualan, Pesanan Pembelian, Permintaan Transfer,
+  Kiriman Kontainer, dan Packing List Kapal juga bisa dilihat dengan cara yang sama.
+- **Web outlet › Import Data**: semua jenis import desktop bisa dijalankan dari HP: unduh template, pilih file, periksa, lalu import. Nama jenisnya juga muncul
+  di pencarian menu.
+- **Web outlet › Ekspor & Backup**: membuat, mengunduh, memeriksa, dan menghapus paket ekspor, juga mengatur jadwal otomatis.
+- **Web outlet › Integrasi Quinos**: buka, cek, petakan, dan import penjualan Quinos dari HP, termasuk Kelola Profil dan Daftar Pemetaan.
+- **Web outlet › Data Terhapus**: melihat, memulihkan, dan menghapus permanen data yang batal atau terhapus.
+- **Web outlet › Bersihkan Data**: membersihkan data uji coba atau jenis data tertentu (khusus admin perusahaan).
+- **Web outlet › Penjualan › Daftar Harga Jual** dan **Pembelian › Daftar Harga Beli**: membuat, mengubah, dan menghapus daftar harga kini bisa dari HP,
+  dengan isian dan peringatan yang sama seperti desktop (Dasar ± %, pembulatan, cabang, Qty Min, Kode di Supplier, Harga Dasar, HPP, dan margin menurut hak).
+- **Web outlet › Daftar Harga**: tombol **Alat** untuk mengisi dari Harga Dasar atau harga beli terakhir, menyalin dari daftar lain, menaikkan atau menurunkan
+  harga sekaligus, menghapus beberapa baris, dan **Ekspor Excel** (hak **Salin Semua**).
+- **Web outlet › Penjualan › Faktur Penjualan**: faktur lengkap kini bisa dibuat dan diubah dari HP, termasuk jatuh tempo, jenis PPN, pembulatan, biaya layanan
+  dan PB1, catatan baris, job, nomor kartu, serta jual ke perusahaan satu grup dengan cabang tujuannya.
+- **Web outlet › Faktur Penjualan › Import dari**: isi faktur dari Pesanan Masuk, Pesanan Penjualan, Kiriman, faktur lain, teks tempelan, CSV, atau Excel.
+- **Web outlet › Faktur Penjualan**: daftar dengan kolom yang sama seperti desktop, rincian pembayaran, salin jadi faktur baru, buat retur, pulihkan, dan cetak
+  dengan atau tanpa harga (struk, A4 / A5, atau dibagikan sebagai gambar).
+- **Web outlet › Penjualan › Pesanan Penjualan**: membuat, mengubah, menutup, dan membatalkan pesanan konsumen, menyalin teksnya untuk WhatsApp, dan membuat
+  fakturnya dari HP.
+- **Web outlet › Penjualan › Pesanan Masuk**: pesanan dari perusahaan satu grup bisa dilihat dan difakturkan dari HP.
+- **Web outlet › Penjualan (Kasir)**: tombol item per kategori, pemindai barcode, diskon persen, uang diterima dan kembalian, serta cetak struk otomatis setelah
+  simpan.
+- **Web outlet › Kendaraan**: daftar, tambah, ubah, dan hapus kendaraan kini bisa dari HP, lengkap dengan **Kartu Kendaraan** (ringkasan biaya, dokumen, dan
+  rincian biaya) serta cetak kartunya.
+- **Web outlet › Catat Biaya**: biaya kendaraan atau dokumennya bisa dicatat dari HP, dibayar dari kas / bank atau sebagai utang ke supplier.
+- **Web outlet › Pengemudi**: data pengemudi dan SIM bisa diisi dan dicari dari HP; nomor teleponnya bisa langsung ditelepon.
+- **Web outlet › Dokumen Kendaraan**: STNK, pajak, KIR, asuransi, dan BPKB bisa dicatat dan diperpanjang dari HP, dengan saringan jatuh tempo.
+- **Web outlet › Merek & Model** dan **Kategori Biaya**: bisa diatur dari HP dengan isian yang sama seperti desktop.
+- **Web outlet › Laporan › Menu Laporan**: semua laporan selain Analisa kini bisa dibuka dari HP, dengan pilihan laporan dan filter yang sama dengan desktop. Tersedia
+  halaman 5 / 10 / 25 / 50 baris, total seluruh hasil, **Export Excel**, dan **Cetak / Preview** dalam bentuk PDF yang bisa dibagikan.
+- **Web outlet › Menu Laporan**: rincian baris bisa dibuka dari hasilnya (Selisih Stok Harian, laporan Angkutan), **Cetak Closing** ada di Laporan Closing, dan
+  **Isi Bukti Potong** ada di laporan bukti potong.
+- **Web outlet › Laporan › Paket Laporan**: memilih bagian, membuat, lalu membuka, menyimpan, atau membagikan paket PDF kini bisa dari HP.
+- **Web outlet › Cari menu**: nama laporan dan pilihan laporannya ikut ditemukan.
+- **Web outlet › Penjualan › Konsumen** dan **Pembelian › Supplier**: menambah, mengubah, menonaktifkan, dan menghapus kini bisa dari HP, dengan isian yang
+  sama seperti desktop (termasuk Daftar Harga, Termin, dan Jenis pengangkut bila fiturnya dipakai).
+- **Web outlet › Supplier › Peta Item**: item dan satuan dari tulisan nota supplier bisa diganti atau dihapus, lengkap dengan pencarian.
+- **Web outlet › Penjualan › Promo**: diskon periode dan beli X gratis Y bisa dibuat, diubah, dan dihapus dari HP.
+- **Web outlet**: daftar Konsumen, Supplier, Peta Item, dan Promo bisa diunduh ke Excel menurut cari dan saringan yang sedang dipakai (hak **Salin Semua**).
+- **Web outlet › Persediaan › Stok Opname**: membuat dokumen, memilih item, Open, Close, dan Close beberapa dokumen sekaligus kini bisa dari HP, sama seperti desktop.
+- **Web outlet › Persediaan › Stok Opname Langsung**: membuat, mengubah, mencetak, dan menghapus Stok Opname kini bisa dari HP. Baris opname yang sudah tersimpan disimpan
+  satu per satu, jadi tidak menimpa pekerjaan orang lain.
+- **Web outlet › Persediaan › Daftar Opname**: mengatur daftar item, PIC, lokasi, dan urutannya, termasuk Pilih item, tempel dari Excel, dan daftar dari Moving Index.
+- **Web outlet › Closing › Uang per Shift**: tunai, slip EDC, kas keluar / masuk, bayar faktur, setoran, dan pencocokannya bisa diisi dari HP. Kas fisik dan setoran yang
+  masih kosong di Closing kas terisi dari sini.
+- **Web outlet › Opname Harian**: Generate dokumen, daftar semua dokumen, Ganti PIC, cetak lembar dan hasil hitung, riwayat, Buka Kembali, dan Batalkan.
+- **Web outlet › Closing › Penjualan**: penerimaan per outlet Quinos, jual grup, dan **Petakan yang belum…** untuk item dan pembayaran yang belum punya tujuan.
+- **Web outlet › Closing › Kas**: asal angka kas, dokumen yang akan dibuat Tutup Kas, mutasi kas hari itu, dan Cetak Laporan Setoran.
+- **Web outlet › Closing**: Laporan Closing lengkap dan ringkas (A4) serta struk Hasil Hitung Stok bisa dicetak dari peramban.
+- **Web outlet › Closing › Atur**: akun setoran, closing mundur, dan frekuensi opname menurut Moving Index beserta perkiraan bebannya.
+- **Web outlet › Closing List**: saringan Belum Tutup Kas, Kas bergeser, dan outlet lain.
+- **Web outlet › Jenis PPN**, **Jenis Potongan**, dan **Jenis Kas Outlet** (Sistem › Master Pendukung): menambah, mengubah, dan menghapus kini bisa dari HP,
+  dengan isian dan hak yang sama seperti desktop.
+- **Web outlet › Penomoran Dokumen**: format nomor tiap jenis dokumen bisa diubah dari HP. Contoh nomor langsung mengikuti isian, dan **Kembalikan Bawaan**
+  mengisi lagi format semula.
+- **Web outlet › Template Cetak**: melihat pratinjau, mengubah nama, kertas, dan jabatan, menjadikan utama, mengaktifkan banyak template sekaligus, menduplikat,
+  mengekspor, mengimpor, dan menghapus template.
+- **Web outlet › Template Cetak**: template teks (dot-matrix) bisa dibuat dan diubah di editor, lengkap dengan pratinjau data contoh, daftar field, sisipan
+  siap pakai, dan pengaturan kertas.
+- **Web outlet › Persediaan › Pesanan Transfer**: melihat permintaan barang dari cabang lain dan membuat Transfer Keluar dari sisanya dengan satu tombol.
+- **Web outlet › Persediaan › Rakitan / Produksi**: merakit dan membongkar dari HP. Komponen terisi dari master item, dan biaya terlihat sebelum disimpan.
+- **Web outlet › Persediaan › Pecah Stok**: memecah item kemasan menjadi item ecer, dengan pilihan hasil dan qty hasil yang bisa diketik.
+- **Web outlet › Persediaan › Rekalkulasi Stok & HPP**: Cek, baca hasil, lalu jalankan. Prosesnya berjalan di server, jadi layar boleh ditutup.
+- **Web outlet › Transfer Keluar**: tanggal, no. referensi, satuan per baris, stok, HPP, total, dan **Dari permintaan** kini ada seperti di desktop.
+- **Web outlet › Transfer Masuk**: tanggal terima, no. referensi, dan catatan bisa diisi saat menerima kiriman.
+- **Web outlet › Permintaan Transfer**: tanggal, satuan dan catatan per baris, **Tutup permintaan**, dan **Pulihkan** kini bisa dari web.
+- **Web outlet › Transfer, Rakitan, Pecah Stok**: cetak struk, lembar A4, atau A5, tanpa harga atau dengan harga, menurut hak cetak.
+- Web /outlet: enam menu Titipan bisa dipakai dari HP atau browser: Titip Masuk, Retur ke Penitip, Setoran ke Penitip, Titip Keluar, Kembali dari Toko, dan Laku Titipan. Semuanya bisa dilihat, dibuat, diubah, dan dihapus dengan hak yang sama seperti di desktop.
+- Web /outlet: Retur ke Penitip dan Setoran ke Penitip mengisi barisnya sendiri dari sisa titipan atau barang laku yang belum disetor. Kembali dari Toko dan Laku Titipan hanya menawarkan barang yang masih ada di toko itu.
+- Web /outlet: dari daftar Setoran ke Penitip dan Laku Titipan bisa langsung membuka Pembayaran Utang dan Penerimaan Piutang.
+
+### Perbaikan
+- **Jabatan & Hak Akses** dan **User**: jabatan Admin dan user Admin hanya bisa dibuat, diubah, atau dihapus oleh Admin. User lain hanya bisa memberi hak,
+  batas tanggal, dan cabang yang ia punya sendiri.
+- **User**: password dan 2FA user yang jabatannya lebih tinggi hanya bisa diganti atau direset oleh Admin.
+- **Persetujuan Atasan**: persetujuan hanya berlaku untuk hal yang tertulis di dialognya (menu, aksi, dan tanggal), dan hanya di cabang yang boleh dibuka
+  atasan itu. Salah password atasan berulang kali kini diblokir sementara seperti saat login.
+- **Izin Backdate**: yang bukan Admin tidak bisa lagi mengatur izin untuk dirinya sendiri atau untuk cabang yang tidak boleh ia buka.
+- **Pengaturan Perusahaan › Server email**: password tersimpan dihapus bila server, user, atau SSL-nya diganti tanpa mengisi password baru.
+- **Pengaturan Perusahaan › Ringkasan mingguan**: hanya bisa dilihat, dikirim, atau diganti penerimanya oleh yang memang boleh melihat semua isinya.
+- **Pengaturan Perusahaan › Hubungkan ke grup…**: percobaan menghubungkan dibatasi dan tercatat di Log Login perusahaan tujuan.
+- **Web outlet › struk Penjualan dan Pembelian** kini mengikuti batas lihat jabatan.
+- **Master › Supplier**: kode yang sudah dipakai kini ditolak dengan pesan "Kode supplier … sudah dipakai", bukan pesan umum.
+- **Web outlet**: isian yang salah atau kosong di form kini ditandai tepat di bawah isiannya.
+- **Web outlet › User**: syarat password yang tertulis kini sama persis dengan yang diperiksa saat disimpan, dan web mengingatkan bahwa menjadikan user Admin
+  wajib mengisi password baru.
+- **Web outlet › Jabatan & Hak Akses**: isian Batas backdate dan Batas lihat kini menjelaskan arti angkanya.
+- **Sistem › Pengaturan Cetak**: keterangan "(tanpa harga)" pada Pesanan Pembelian di daftar judul tanda tangan tidak lagi tertulis dua kali.
+- **Web outlet › Kas Masuk, Kas Keluar, Transfer Kas**: total, keterangan Sumber, dan peringatan uang laci kini dihitung server, jadi selalu sama dengan desktop.
+- **Web outlet › Retur dan Pelunasan**: total, pajak, dan potongan kini dihitung server dengan aturan yang sama dengan desktop, bukan perkiraan di HP.
+- **Web outlet › Retur dan Pelunasan**: retur yang memotong dokumen lain dan pelunasan yang memakai Pembulatan atau Potongan & biaya kini bisa diubah di HP.
+- **Web outlet › Bagikan**: struk yang sangat panjang kini tetap bisa dijadikan gambar.
+- **Web outlet**: dokumen penjualan dan pembelian yang dibuka dari laporan kini menampilkan potongan per barang.
+- **Web outlet › Penjualan**: harga dan potongan kini bisa diubah tanpa hak **Ubah Harga & Potongan Penjualan** dengan persetujuan atasan saat Simpan, sama
+  dengan desktop. Sebelumnya isiannya terkunci.
+- **Penjualan › Promo** (desktop dan web): jam selesai 24:00 kini tetap terbaca 24:00 saat promo dibuka lagi. Sebelumnya terbaca 23:59, dan menyimpan ulang promo
+  itu mengubah jam selesainya menjadi 23:59.
+- **Web outlet › Closing**: pesan import yang banyak kini bisa ditampilkan semuanya; dulu sebagian terpotong.
+- **Web outlet › Closing**: teks Salin untuk WhatsApp kini sama persis dengan desktop.
+- **Web outlet › Transfer Keluar dan Permintaan Transfer**: jabatan yang hanya punya hak Ubah kini bisa mencari dan menambah item saat mengubah dokumen.
+- **Web outlet › Transfer dan Permintaan**: menutup form dengan isian yang belum disimpan kini ditanya dulu.
+
+### Perlu diperhatikan
+- Staf bukan Admin yang mengelola user (mis. HRD) tidak bisa lagi memasang jabatan yang haknya tidak ia punya. Minta Admin memasangnya, atau tambahkan
+  hak yang sama ke jabatan staf itu. Mengganti nama dan status user biasa tetap bisa; password dan 2FA hanya untuk
+  user yang jabatannya tidak lebih tinggi daripada staf itu.
+- Staf bukan Admin yang jabatannya punya batas tanggal harus mengisi **Batas backdate** dan **Batas lihat** saat membuat jabatan baru. Kosong (tanpa batas) ditolak.
+- Satu simpan yang butuh beberapa persetujuan, mis. mengubah faktur + tanggal lampau + harga, kini menampilkan dialog **Persetujuan Atasan** satu per
+  hal, paling banyak 3. Bila masih kurang, buat Izin Backdate dulu atau minta atasan yang menyimpannya.
+- Atasan harus punya akses ke cabang dokumennya supaya bisa menyetujui.
+- Sesudah mengganti server atau user email, isi lagi passwordnya. Server email di jaringan dalam (mis. 192.168.1.10) tidak bisa dipakai lagi.
+- Ringkasan mingguan: user bukan Admin butuh hak **Ubah** Pengaturan Perusahaan, laporan **Ringkasan Eksekutif**, **Lihat harga pokok (HPP) di laporan**, dan akses semua cabang.
+- **Web outlet**: daftar transaksi dan closing kini mulai dari **bulan ini**, sebelumnya 7 hari terakhir. Pilih **7 hari** atau tanggal lain di kanan kolom cari.
+- **Web outlet** di HP: bila jabatan punya lebih dari lima tombol bawah, **Closing** dibuka lewat **Menu** atau aksi cepat di **Dashboard**.
+- **Web outlet › Kunci & Tutup Buku**: **Buka kembali periode** dari web wajib berisi alasan, yang dicatat di Log Aktivitas. Di desktop alasannya belum diminta.
+- **Web outlet › Packing List Kapal**: baris diisi satu per satu lewat lembar isian, bukan diketik langsung di tabel seperti desktop. Untuk banyak
+  baris sekaligus pakai **Import Excel / teks…** atau **Tempel no. kontainer…**.
+- **Web outlet › Kiriman Kontainer** dan **Packing List Kapal**: cetak ke printer dot-matrix dan mengubah template cetak tetap di desktop.
+- **Web outlet › Pelepasan Aset**: daftar dibuka dengan rentang **Bulan ini**, sedangkan di desktop sejak 1 Januari. Ganti rentangnya untuk melihat yang lebih lama.
+- **Web outlet › Pengaturan Perusahaan**: bila orang lain menyimpan pengaturan saat layar Anda masih terbuka, simpan dari web ditolak dan Anda diminta memuat
+  ulang, supaya perubahan orang itu tidak tertimpa.
+- **Web outlet › Kas Masuk, Kas Keluar, Transfer Kas**: **Simpan** kini langsung menyimpan tanpa pertanyaan, sama seperti desktop. Pertanyaan hanya muncul untuk transfer
+  uang laci yang tidak lewat kas setoran.
+- **Web outlet › Item Masuk** dan **Item Keluar**: daftar kini terbuka dengan rentang **Bulan ini**, sebelumnya 7 hari terakhir. Jabatan yang hanya punya
+  hak Lihat bisa mengajukan **Ubah** dan **Hapus**, dan atasan diminta menyetujui saat itu juga.
+- **Web outlet › Kartu Stok**: centang **Ringkas** diganti **Semua mutasi**, sama dengan desktop. Tanpa centang, kartu tetap ringkas.
+- **Web outlet › Pembelian, Retur, dan Pelunasan**: daftar awalnya menampilkan bulan ini, sebelumnya 7 hari terakhir.
+- **Web outlet › Pembayaran Utang**: kas / bank bawaan kini kas laci cabang bila ada, sama dengan desktop. Periksa akunnya sebelum menyimpan.
+- **Web outlet › Pembelian**: cetak ke printer dot-matrix dan template cetak buatan sendiri tetap lewat desktop.
+- **Web outlet › Tim**: status dan jam dihitung dari aplikasi desktop. Karyawan yang hanya memakai web tampil Offline walau sedang bekerja.
+- **Web outlet › Dashboard**: bagi yang punya hak Dashboard, **Penjualan hari ini** kini menjumlah semua faktur hari ini, termasuk penjualan ke perusahaan satu
+  grup, sehingga bisa berbeda dari angka di Closing.
+- **Web outlet › Tagihan Biaya › Bayar** hanya untuk satu tagihan tanpa potongan. Beberapa tagihan sekaligus atau dengan potongan tetap lewat menu Pembayaran Utang.
+- **Web outlet › Cetak** selalu memakai template bawaan. Template rancangan sendiri, struk 58 mm, dan printer dot-matrix tetap dicetak dari aplikasi desktop.
+- **Web outlet**: mencetak faktur atau pesanan pembelian dengan harga butuh hak **Cetak Pembelian: Faktur (dengan harga)**, **Cetak Faktur Pembelian dengan Harga Modal**,
+  dan **Lihat Harga di Pembelian & Retur Pembelian**, sama dengan desktop.
+- **Web outlet › Bersihkan Data** meminta password Anda lagi, dan kode verifikasi dua langkah bila aktif. Bila jumlah datanya berubah sejak Periksa, harus Periksa lagi.
+- **Web outlet › Integrasi Quinos**: pilihan "Hapus permanen" bawaannya mati, berbeda dari desktop. Tanpa centang, faktur lama dibatalkan seperti biasa.
+- **Web outlet › Bersihkan Data**: **Semua cabang** bawaannya tidak dicentang, berbeda dari desktop; pilih cakupannya dulu.
+- **Web outlet › Data Terhapus**: hapus permanen hanya satu per satu.
+- **Web outlet › Daftar Harga**: daftar yang baru berlaku bulan depan langsung tampil, karena batas akhir saringannya kosong. Di desktop **s/d** mulai dari hari ini.
+- **Web outlet › Daftar Harga**: **Ekspor Excel** mengambil daftar yang sudah tersimpan. Simpan dulu bila ada perubahan.
+- **Web outlet › Faktur Penjualan**: kamera HP belum bisa memindai barcode, dan cetak ke printer dot-matrix atau dengan template buatan sendiri tetap lewat
+  desktop.
+- **Web outlet › Dokumen Kendaraan**: tombol **Simpan & Catat Biaya** di desktop menjadi centang **Catat biayanya sesudah disimpan** di web.
+- **Web outlet › Kategori Biaya**: bila dua orang mengubahnya bersamaan, yang terakhir menekan **Simpan** yang berlaku, sama seperti di desktop.
+- **Web outlet › Paket Laporan**: paket yang dibuat dari web berisi tabel tanpa grafik. Untuk paket bergrafik, buat dari aplikasi desktop.
+- **Web outlet**: menu **Laporan › Analisa** tetap hanya ada di aplikasi desktop.
+- **Web outlet › Promo**: menghapus promo meminta alasan dan mencatatnya di Riwayat. Promo yang dihapus tidak bisa dipulihkan; nonaktifkan bila hanya ingin
+  menghentikannya.
+- **Web outlet › Closing**: Buka Kembali dan Buka Kembali Kas kini tampil juga untuk pengguna tanpa hak itu, dan meminta persetujuan atasan di HP yang sama, seperti desktop.
+- **Web outlet › Cetak**: printer dipilih di dialog cetak peramban. Printer dot-matrix dan template buatan sendiri tetap dari desktop.
+- **Web outlet › Template Cetak**: tata letak template grafis tetap diubah di aplikasi desktop. Pilihan template di sini berlaku untuk cetak dari desktop.
+- **Web outlet › Penomoran Dokumen**: tiap jenis dokumen disimpan sendiri-sendiri, dan nomor barunya ditanyakan dulu sebelum disimpan.
+- **Web outlet › Transfer Masuk**: tombol **Terima** kini membuka form dulu. Stok baru masuk setelah **Terima** ditekan di form itu.
+- **Web outlet › Rekalkulasi Stok & HPP**: selama menyimpan, transaksi berstok di semua cabang menunggu. Jalankan di luar jam ramai.
+- Dari web, dokumen titipan dicetak lewat **⋯ › Cetak…** sebagai struk 80 mm atau lembar A4 / A5. Printer dot-matrix dan template rancangan sendiri tetap lewat desktop.
+
 ## 1.1.3 (25 Desember 2026)
 
 ### Baru
