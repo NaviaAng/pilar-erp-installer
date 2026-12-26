@@ -2,6 +2,17 @@
 
 Catatan perubahan tiap versi aplikasi desktop Pilar ERP. Installer: [Releases](https://github.com/NaviaAng/pilar-erp-installer/releases/latest) atau https://app.pilarsukses.com/unduh/.
 
+## 1.1.6 (26 Desember 2026)
+
+### Perbaikan
+- **Web**: rincian dokumen yang terbuka dari daftar kini punya tombol **Ubah**, tidak hanya di menu **⋯** baris.
+- **Web**: daftar di layar komputer tidak lagi terpotong di kanan. Kolom tambahan disembunyikan bila tidak muat (lengkapnya ada di rincian dan Excel), dan
+  menu **⋯** selalu terlihat.
+- **Web**: rincian dokumen di komputer tampil lebih lebar.
+- **Web › Saldo Rekening Koran**: di HP, isian tidak lagi keluar dari kartunya dan nama bulan tidak terpotong.
+- **Web › Akun (COA)**: nama akun tidak lagi menyusut menjadi satu huruf per baris.
+- **Web › Closing Harian › Kas**: hitungan per pecahan uang dilipat (**Hitung per pecahan (opsional)**), tertutup bawaan, sama dengan desktop.
+
 ## 1.1.5 (26 Desember 2026)
 
 ### Perbaikan
