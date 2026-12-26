@@ -2,6 +2,53 @@
 
 Catatan perubahan tiap versi aplikasi desktop Pilar ERP. Installer: [Releases](https://github.com/NaviaAng/pilar-erp-installer/releases/latest) atau https://app.pilarsukses.com/unduh/.
 
+## 1.1.7 (27 Desember 2026)
+
+### Baru
+- **Penjualan › Tanda Terima Tagihan**: catat faktur yang diserahkan ke konsumen; saat tanggal diterima diisi, jatuh tempo faktur dihitung ulang.
+  Bisa dicetak. Faktur yang ada di tanda terima tidak bisa dibatalkan atau dihapus sebelum dikeluarkan.
+- **Akuntansi › Faktur Pajak**: isi nomor faktur pajak penjualan dan unduh daftarnya ke Excel.
+- **Konsumen & Supplier**: data pajak (NPWP, nama dan alamat pajak, PKP, jenis potongan PPh); konsumen juga batas kredit. Pelunasan bisa **mengusulkan
+  PPh** yang dipotong.
+- **Kiriman**: batas kredit dan lewat jatuh tempo menahan pengantaran (bisa dilepas), tandai sengketa, akrual akhir bulan (bawaan mati), dan
+  pencocokan tagihan supplier dengan biaya perkiraan.
+- **Laporan**: Faktur Belum Tukar Faktur, Rekap PPh per Masa, Faktur Pajak Keluaran, dan **Kontainer Belum Kembali**.
+- **Kiriman › Bebas biaya s/d**: catat batas bebas biaya kontainer (demurrage); daftar Kiriman mewarnainya saat tinggal 2 hari atau lewat, dan
+  kontainer yang sudah diantar tetapi belum kembali tetap tampil di **Belum selesai saja**.
+- **Sopir**: pilih **Akun Aplikasi** di data Pengemudi; sopirnya mendapat menu **Tugas Saya** di web (HP): Berangkat / Selesai, lapor kendala, foto
+  surat jalan, dan uang jalan miliknya.
+- **Angkutan › Truk & Sopir**: Surat Perintah Jalan (SPJ), Uang Jalan, Realisasi, Rekap Sopir (premi dan potong kasbon), dan Master Truk (jenis,
+  rute, tarif vendor). Trip vendor bisa ditarik ke **Tagihan Biaya**. Di desktop dan web.
+- **Kendaraan › Perawatan**: Catatan Km, Jadwal Servis, Perintah Kerja, Ban, Kejadian Kendaraan, dan Cicilan Leasing. **Item Keluar** dan
+  **Tagihan Biaya** bisa memilih Perintah Kerja. Di desktop dan web.
+- **Laporan**: laporan Truk & Sopir dan Perawatan Armada.
+- **Aset Tetap › Tambah Nilai**: tambah harga perolehan aset (overhaul, ganti bak, renovasi); selisih penyusutannya dibagi ke sisa umur.
+- **Web di komputer** (lebar layar minimal 1024 px): judul kolom di daftar bisa ditekan untuk mengurutkan (Shift + klik menambah kolom urut),
+  **Saring kolom** menyaring per kolom, **Kolom** menyembunyikan kolom, dan lebar kolom bisa ditarik. Pilihan kolom dan lebarnya diingat di
+  peramban itu. Tidak ada di Menu Laporan, Akun (COA), dan daftar berkelompok. Tabel rincian dokumen bisa diurutkan per satu kolom.
+- **Web**: isian tanggal bisa diketik (mis. 05122026) atau dipilih dari kalender. Di daftar, saringan **Pilih tanggal…** memilih rentang di
+  satu kalender.
+- **Web**: pilihan yang panjang (lebih dari 10, mis. akun atau pemasok) bisa dicari dengan mengetik. Meninggalkan kotaknya memakai baris yang
+  disorot, sama dengan Tab.
+- **Web di komputer**: tampilan lebih rapat, dan jendela isian yang tidak memenuhi layar bisa digeser dengan menarik judulnya.
+
+### Perbaikan
+- **Menu Laporan › Laporan Biaya › Biaya Dibayar di Muka** kini tampil di daftar laporan, dan haknya bisa diberikan ke jabatan.
+- **Web**: bentuk isian teks, angka, centang, tab, dan pesan pemberitahuan diseragamkan.
+- **Web › Izin Backdate**: **Berlaku sampai** diisi sebagai tanggal dan jam terpisah, dengan bentuk tanggal yang sama dengan isian lain.
+
+### Perlu diperhatikan
+- Menu dan hak baru hanya diberikan ke jabatan Admin. Beri ke jabatan lain lewat **Jabatan & Hak Akses**.
+- Fitur **Penagihan & Pajak** dan **Truk & Sopir** dinyalakan di **Sistem › Pengaturan Perusahaan › Fitur** (Truk & Sopir butuh fitur
+  Kendaraan).
+- Nilai suku cadang di Perintah Kerja hanya terlihat bagi pemegang hak harga modal Item Keluar.
+- **Web**: tanggal yang diketik tetapi tidak dikenali menahan **Simpan** sampai diperbaiki.
+- **Web**: bila yang diketik di kotak pilihan tidak ada di daftar, klik tombol berikutnya tidak dijalankan; periksa pilihannya, lalu klik lagi.
+- **Web di HP**: ketuk kotak tanggal membuka kalender tanpa papan ketik layar.
+- **Web**: **Unduh Excel** tidak mengikuti saringan dan urutan per kolom; pakai **Salin semua** untuk isi yang sama dengan layar.
+- **Web di komputer**: bila jendela dipersempit di bawah 1024 px, saringan per kolom tetap berlaku; daftar memberi tahu dan menyediakan
+  **Hapus saringan**.
+
 ## 1.1.6 (26 Desember 2026)
 
 ### Perbaikan
