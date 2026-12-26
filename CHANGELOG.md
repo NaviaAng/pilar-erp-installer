@@ -2,6 +2,14 @@
 
 Catatan perubahan tiap versi aplikasi desktop Pilar ERP. Installer: [Releases](https://github.com/NaviaAng/pilar-erp-installer/releases/latest) atau https://app.pilarsukses.com/unduh/.
 
+## 1.1.5 (26 Desember 2026)
+
+### Perbaikan
+- **Web outlet › Opname** kini sama dengan desktop. Di dalam tanggal yang dibuka di Closing, daftarnya hanya berisi dokumen tanggal itu. Dari
+  **Persediaan › Opname Harian**, daftarnya memakai rentang tanggal dengan bawaan **Hari ini**, jadi dokumen lama tidak lagi bercampur.
+- **Web outlet › Opname**: menu **⋯** di tiap dokumen kini berisi **Ubah** (atau **Lihat**), **Mulai Hitung**, dan Riwayat, tidak hanya cetak. Tombol **Mulai
+  Hitung** di atas daftar membuka beberapa dokumen Draft sekaligus.
+
 ## 1.1.4 (26 Desember 2026)
 
 ### Baru
