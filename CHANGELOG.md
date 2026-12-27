@@ -2,6 +2,12 @@
 
 Catatan perubahan tiap versi aplikasi desktop Pilar ERP. Installer: [Releases](https://github.com/NaviaAng/pilar-erp-installer/releases/latest) atau https://app.pilarsukses.com/unduh/.
 
+## 1.1.10 (27 Desember 2026)
+
+### Baru
+- **Web di HP**: pilihan **Tampilan** (**Terang** / **Gelap** / **Ikut sistem**) di kartu pengguna (tombol inisial di kanan atas). Diingat di perangkat
+  itu, juga untuk halaman masuk. Bawaannya **Ikut sistem**, sama seperti sebelumnya.
+
 ## 1.1.9 (27 Desember 2026)
 
 ### Perbaikan
