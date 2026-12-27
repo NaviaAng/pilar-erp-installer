@@ -2,6 +2,19 @@
 
 Catatan perubahan tiap versi aplikasi desktop Pilar ERP. Installer: [Releases](https://github.com/NaviaAng/pilar-erp-installer/releases/latest) atau https://app.pilarsukses.com/unduh/.
 
+## 1.1.9 (27 Desember 2026)
+
+### Perbaikan
+- **Web (layar lebar) › form dokumen** (Faktur Penjualan, Kasir, Pembelian): **Header** kini di atas dengan isian berjajar 3–4 kolom, **Detail** selebar
+  halaman di bawahnya, lalu **Footer**, sama dengan form desktop. Sebelumnya Header di kiri dan Detail di kanan, sehingga daftar item sempit.
+- **Web (layar lebar) › Detail Faktur Penjualan, Kasir, dan Pembelian**: tiap item kini satu baris seperti grid desktop (Item, Qty, Harga, Pot. %,
+  Pot. Rp, Jumlah, lalu **Catatan** dan **Hapus**), dengan judul kolom sekali di atas daftar. Berlaku mulai lebar jendela 1360 px; di jendela yang lebih
+  sempit, tablet, dan HP tampilannya tidak berubah.
+- **Web (layar lebar) › form dokumen lain** (Transfer, Permintaan Transfer, Pesanan Penjualan / Pembelian, Retur, Item Masuk / Keluar, Titipan,
+  Rakitan, Pecah Stok, Saldo Awal Stok, Daftar Harga, resep / komponen Item): tiap item juga satu baris dengan judul kolom di atasnya. **Stok** dan
+  **Jumlah** kini kolom sendiri; peringatan baris (mis. "Melebihi stok") tampil di bawah barisnya. Bila jendela terlalu sempit untuk semua kolom
+  form itu, barisnya tetap bertingkat seperti di HP.
+
 ## 1.1.8 (27 Desember 2026)
 
 ### Perbaikan
