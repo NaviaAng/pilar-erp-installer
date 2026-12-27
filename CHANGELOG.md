@@ -2,6 +2,14 @@
 
 Catatan perubahan tiap versi aplikasi desktop Pilar ERP. Installer: [Releases](https://github.com/NaviaAng/pilar-erp-installer/releases/latest) atau https://app.pilarsukses.com/unduh/.
 
+## 1.1.8 (27 Desember 2026)
+
+### Perbaikan
+- **Web**: ikon aplikasi di tab peramban dan di layar utama HP kini muncul di server (sebelumnya kosong).
+- **Dasbor admin**: akun bukan admin yang password-nya sudah kedaluwarsa tidak lagi disuruh mengisi password baru di halaman masuk yang tidak
+  punya isiannya. Pesannya kini menjelaskan bahwa akun itu tidak boleh memakai dasbor, dan password-nya diganti lewat aplikasi desktop atau web
+  outlet.
+
 ## 1.1.7 (27 Desember 2026)
 
 ### Baru
