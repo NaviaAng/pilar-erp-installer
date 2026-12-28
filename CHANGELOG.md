@@ -2,6 +2,17 @@
 
 Catatan perubahan tiap versi aplikasi desktop Pilar ERP. Installer: [Releases](https://github.com/NaviaAng/pilar-erp-installer/releases/latest) atau https://app.pilarsukses.com/unduh/.
 
+## 1.1.11 (28 Desember 2026)
+
+### Baru
+- **Closing Harian › Tutup Kas**: salah gesek antar bank (satu EDC kurang dan EDC lain lebih sama besar, mis. BRI -81.000 dan MANDIRI +81.000) kini dibuatkan
+  **Transfer Kas** otomatis antar akun bank itu. Rencananya terlihat di kotak **Dibuat saat Tutup Kas** dan dibatalkan lewat **Buka Kembali Kas**.
+
+### Perlu diperhatikan
+- Salah gesek antar bank tidak perlu lagi diinput sendiri lewat **Transfer Kas**. Bila sudah diinput dengan tanggal, akun asal, akun tujuan, dan jumlah yang sama,
+  Tutup Kas tidak membuatnya lagi. Bila diinput dengan tanggal atau jumlah lain, batalkan yang manual supaya tidak tercatat dua kali.
+- Hari yang kasnya sudah ditutup sebelum pembaruan ini tidak diubah. Bila perlu dibuatkan pindahannya: **Buka Kembali Kas** lalu **Tutup Kas** lagi.
+
 ## 1.1.10 (27 Desember 2026)
 
 ### Baru
